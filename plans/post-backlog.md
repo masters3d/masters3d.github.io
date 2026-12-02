@@ -105,6 +105,7 @@ which the template shows once both posts are published
 | 61 | 2028-01-15 | B77 | Career success metrics, individual and organizational, and growth strategies | `career-success-metrics-individual-and-organizational` |
 | 63 | 2028-01-22 | U05 | The River Will Take You | `the-river-will-take-you` |
 | 64 | 2028-01-29 | U06 | If Everything Is a Sev 2, Nothing Is | `if-everything-is-a-sev-2-nothing-is` |
+| 67 | 2028-02-05 | U10 | Reading With My Ears | `reading-with-my-ears` |
 
 ## Engineering Systems
 
@@ -221,6 +222,7 @@ date is a placeholder far enough out to keep the draft gate quiet.
 | U07 | A year of worklogs: from personal "plans" in November 2025 (a little over a year for the author, about a year for the team); what worklogs are for (tracking work as you do it, filing away bugs and edge cases with context for later or for another agent), what they are not (not the ADO board, features, or epics), how metadata stretched them (task/bug and PBI roles, sub-issues, sprint-scoped PBIs vs long-lived worklogs, features and epics), growing pains with teams that track everything in ADO, the no-PM reporting gap, what other teams use, and a year-two bridge instead of more stretching. Combines the U08 draft at the author's request; kept separate from `one-year-after-opus-4-5`. Author's own experience, so it is in the Release Schedule (#4, off-cycle on the one-year mark) | Author's notes, October and November 2026 | Engineering Systems | scheduled | `a-year-of-worklogs` |
 | U08 | Reporting features and epics without a PM or Scrum Master | Author's notes, October 2026 | Engineering Systems | merged into U07 | `a-year-of-worklogs` |
 | U09 | Ten years in software engineering (2016 to 2026): from fear of code to senior-level judgment, ownership, and helping others grow; sequel to `from-creative-tools-to-software-engineering`. Author's own experience, so it is in the Release Schedule (#65, moved up to 2026-12-01; PIE theory and locus of control moved to 2026-12-11 and 2026-12-21 to spread out December) | Author's notes | Software Engineering | scheduled | `ten-years-in-software-engineering` |
+| U10 | Listening counts as reading: a light reading history and audiobooks as the main way into books, active reading vs passive listening (watching the kids at the pool), disability, Braille and a computer reading a binary file as reasons the channel is an implementation detail, and "the people you meet and the books you read" as connection to people and information, with podcasts a bit of both. Extends the attention-demand map in `the-media-consumption-arc`. Author's own experience, so it is in the Release Schedule (#67) | Author's notes, December 2026 | Human Systems | draft | `reading-with-my-ears` |
 
 ## Covered by Existing Posts
 
