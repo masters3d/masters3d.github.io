@@ -2,17 +2,21 @@
 title = "Reading With My Ears"
 date = "2028-02-05"
 draft = true
-description = "For years I felt odd saying I had read a book when I had listened to it. Braille and a computer reading a file changed my mind about what counts as reading, a brain-imaging study points the same way, and a study on mind wandering shows what listening costs. The saying about the people you meet and the books you read leaves the channel out."
+description = "I am not able to read a book for long hours, so I listen to audiobooks, and at work a program reads long documents to me. Understanding is what I am after, and consuming is just the first part of it. Next I want reading that feels like an Iron Man briefing, with the world still in view."
 template = "blog-post.html"
 [taxonomies]
 categories = ["Human Systems"]
-tags = ["reading", "books", "audiobooks", "podcasts", "media", "attention", "accessibility", "connection"]
+tags = ["reading", "books", "audiobooks", "text-to-speech", "podcasts", "accessibility", "attention", "learning", "ar"]
 [extra]
 editorial_track = "human-systems"
 +++
 
-For a long time, when I told people I had read a book, I felt odd about it. I
-had listened to it, and people, as far as I could tell, just read.
+I am not able to read a book for long hours. Even at work, when a long document
+comes my way, I listen to it with text to speech.
+
+For a long time I felt different about listening. When I told people I had read
+a book, I had really listened to it, and people, as far as I could tell, just
+read.
 
 Does listening count as reading? I used to think it did not.
 
@@ -20,100 +24,72 @@ Does listening count as reading? I used to think it did not.
 
 Growing up, there was not a lot of book reading for me. In middle school I read
 some made-up stories, but they were short (nothing too long). The only other
-books I read were religious ones. My first long book came in high school.
+books I read were religious ones, and my first long book came in high school.
 
-At some point I decided to stay away from fiction books, even though fiction is
-my favorite thing to consume. I take it in mostly through what I can see, in
-movies and shows. I have not read science fiction in a long, long time, and the
-last fiction book I remember reading on the page is C. S. Lewis's
-[_The Chronicles of Narnia_](https://www.harpercollins.com/pages/narnia). I am
-not sure why I made that choice for books.
+Fiction is my favorite thing to consume, but I take it in mostly through what I
+can see, in movies and shows. At some point I decided to stay away from fiction
+books, and I am not sure why. The last one I remember reading was C. S. Lewis's
+[_The Chronicles of Narnia_](https://www.harpercollins.com/pages/narnia).
 
-I am not an avid reader. My main way into books has been the audiobook. When I
-was younger you could get audiobooks, but only on tape. My first one came after
-Audible and the move online, and it was George Orwell's
-[_Nineteen Eighty-Four_](https://www.orwellfoundation.com/the-orwell-foundation/orwell/books-by-orwell/nineteen-eighty-four/).
+My main way into books has been the audiobook. When I was younger you could get
+them, but only on tape. My first one came after audiobooks moved online, and it
+was George Orwell's
+[_1984_](https://www.orwellfoundation.com/the-orwell-foundation/orwell/books-by-orwell/nineteen-eighty-four/).
 
-## Passive on purpose
+Reading with my eyes is active. My eyes pick up the words, and my imagination
+builds the scenes.
 
-Reading feels active to me. My eyes pick up the words, and my mind builds the
-scenes out of them. My imagination fills in the rest.
+Listening is more passive, but it lets me keep an eye on my kids at the pool.
+When I mapped my media in
+[The Media Consumption Arc](/blog/the-media-consumption-arc/), I rated
+audiobooks 30-60 for attention demand and a printed book 90-100.
 
-Listening is more passive, and for me that is the appeal. With an audiobook I
-can do something else at the same time. I can watch my kids at the pool while I
-listen.
+## What counts as reading
 
-Passive has a cost, and a 2013 study measured it.
-[Trish Varao Sousa, Jonathan Carriere and Daniel Smilek](https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2013.00892/full)
-gave 235 University of Waterloo students three passages: one to read aloud, one
-to read silently, and one to hear read to them. From time to time the students
-were asked whether their minds had wandered. Listening brought the most mind
-wandering, the lowest memory scores afterward, and the least interest in the
-material. Reading aloud, the most physical of the three, kept minds on the text
-best.
+Some people do not get a choice. A person with a disability may not be able to
+hold a book or see the page, so they read with their ears. A blind person reads
+Braille with their fingertips, and we call that reading.
 
-That fits the rough map I drew in
-[The Media Consumption Arc](/blog/the-media-consumption-arc/), where I rated
-podcasts and audiobooks 30-60 on attention demand and a printed book 90-100. The
-low number lets me listen at the pool. It also means my mind can drift off the
-book, and at the pool the kids get my attention first.
+Computers read too. A program reads a file as binary (ones and zeros), and
+whether the bits come from a disk or over a network is an implementation detail.
+At work, a program reads long documents out loud to me.
 
-## The channel is an implementation detail
+So I think listening counts. Eyes, ears, and fingertips are implementation
+details, and the important thing is understanding. Consuming is just the first
+part of understanding, and it does not matter how the words get into my brain.
 
-Some people do not get to choose. Someone whose disability keeps them from
-holding a book or seeing its page may have to use their ears. A blind reader may
-read Braille with their fingertips, and we call that reading.
-
-Computers read too. A program reads a file as ones and zeros from a disk, and
-nobody objects that it did not use eyes. In software we would call the channel
-an implementation detail. The bytes can come from a disk, a network, or memory,
-and the code that uses them does not change.
-
-I now think listening is reading. A
-[2019 brain-imaging study](https://pmc.ncbi.nlm.nih.gov/articles/PMC6764208/) by
-Fatma Deniz, Anwar Nunez-Elizalde, Alexander Huth and Jack Gallant points the
-same way. Nine people listened to more than two hours of stories from _The Moth
-Radio Hour_ in a brain scanner, and in other sessions read the same stories. The
-researchers mapped which spots of the cortex responded to which kinds of
-meaning, and the maps for listening and reading came out very similar. The areas
-that first take in sound or sight differed, as you would expect. The areas that
-work out meaning did not.
-
-The study has a limit. The reading was one word at a time on a screen, at the
-exact pace of the speech, which is not how anyone reads a paperback.
-
-So for meaning, I think the channel is an implementation detail. For attention
-it makes a difference, and attention decides how much of the meaning arrives. In
-software, two implementations of the same interface can differ in speed and in
-how often they fail, and we still say both of them read the file.
-
-## The people you meet and the books you read
-
-There is a saying I heard somewhere: you will be the same person in five years
-as you are today, except for the people you meet and the books you read. It is
-usually credited to
+There is a saying I heard somewhere that you will be the same person in five
+years as you are today, except for the people you meet and the books you read.
+It is usually credited to
 [Charlie "Tremendous" Jones](https://tremendousleadership.com/pages/charlie), a
-publisher and motivational speaker who spent more than 50 years getting people
-to read. In a
-[2006 profile](https://www.leadernetwork.org/charlie_jones_february_06.htm) he
-called it his favorite saying. I could not find where it first appeared, so I do
-not know whether he coined it.
+publisher and speaker who spent more than 50 years getting people to read.
+
+In a [2006 profile](https://www.leadernetwork.org/charlie_jones_february_06.htm)
+he called it his favorite saying, but I could not find where it first appeared.
+In the same profile he said his monument was getting people to "read, think, and
+share." He also said, "Just reading is no good!"
 
 I like the saying because it is about connection, to people and to information.
-Over five years, what changes you is how much information and how many people
-come into your life.
+I count the books I listened to. I think a podcast counts a little on both
+sides, because you get the information and you get to know the people talking.
 
-There is a wealth of information in a book, read or heard, and in a podcast too.
-I think a podcast is a bit like meeting the people in it. You get what they know
-and how they talk about it, together, so a podcast counts a little on both sides
-of the saying.
+## A briefing like Iron Man
 
-These days, when I say I read a book, I count the ones I listened to. The saying
-counts the books and the people and leaves the channel out. What it leaves to me
-is which ones I let in, and how much attention I give them once they are there.
+Audiobooks and text to speech work for me today, but they only use my ears. I
+think we are going to need more immersive ways to read, to learn and to take in
+information.
 
-_Eyes, ears, fingertips and disks are all channels, and reading happens when the
-meaning arrives. Listening asks less of my attention, which is why it fits
-around watching my kids and also why some of the book can get past me. Five
-years from now I will be the same person except for the books and the people.
-Which ones will you let in?_
+Imagine getting a briefing the way Tony Stark does in the Iron Man movies.
+JARVIS talks him through it, the information floats in front of his eyes, and he
+can still see everything around him.
+
+That is what I mean by immersive. The words would be in my ears and in front of
+my eyes, and I would still have full access to the world outside.
+
+In 2020 I predicted that Apple's AR hardware would be
+[something between a VR headset and HoloLens](/blog/apple-chips-ar-glasses/). I
+was thinking about games then, and now I am thinking about reading.
+
+I am still not able to read a book for long hours. I hope for a future where a
+long document feels like one of those briefings, and I can still keep an eye on
+my kids at the pool.
