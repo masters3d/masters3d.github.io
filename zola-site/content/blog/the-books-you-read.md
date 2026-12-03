@@ -1,7 +1,7 @@
 +++
-title = "Reading With My Ears"
+title = "The Books You Read"
 date = "2028-02-05"
-description = "I am not able to read a book for long hours, so I listen to audiobooks, and at work a program reads long documents to me. Reading is my input, the same as it is for a program or an AI agent, and consuming is just the first part of understanding. Next I want reading that feels like an Iron Man briefing, with the world still in view."
+description = "The difference between you now and you in the future is the books you read and the people you meet. That answers why I read, and listening is how, because I am not able to read a book for long hours. Reading is my input, the same as it is for a program or an AI agent, and next I want it to feel like an Iron Man briefing, with the world still in view."
 template = "blog-post.html"
 [taxonomies]
 categories = ["Human Systems"]
@@ -11,12 +11,24 @@ scheduled = true
 editorial_track = "human-systems"
 +++
 
-I am not able to read a book for long hours. Even at work, when a long document
-comes my way, I listen to it with text to speech.
+The difference between you now and you in the future is the books you read and
+the people you meet.
 
-For a long time I felt different about listening. When I told people I had read
-a book, I had really listened to it, and people, as far as I could tell, just
-read.
+That is how I remember a saying usually credited to
+[Charlie "Tremendous" Jones](https://tremendousleadership.com/pages/charlie), a
+publisher and speaker who spent more than 50 years getting people to read.
+
+In a [2006 profile](https://www.leadernetwork.org/charlie_jones_february_06.htm)
+he said his favorite saying was "You are the same today you'll be in five years
+except for two things: the people you meet and the books you read." I could not
+find where it first appeared.
+
+I like the saying because it is about connection, to people and to information.
+It answers why I read.
+
+Listening is how I read. I am not able to read a book for long hours, so I
+listen to audiobooks, and even at work I listen to long documents with text to
+speech.
 
 Does listening count as reading? I used to think it did not.
 
@@ -47,6 +59,10 @@ audiobooks 30-60 for attention demand and a printed book 90-100.
 
 ## What counts as reading
 
+For a long time I felt different about listening. When I told people I had read
+a book, I had really listened to it, and people, as far as I could tell, just
+read.
+
 Some people do not get a choice. A person with a disability may not be able to
 hold a book or see the page, so they read with their ears. A blind person reads
 Braille with their fingertips, and we call that reading.
@@ -59,18 +75,9 @@ So I think listening counts. Eyes, ears, and fingertips are implementation
 details, and the important thing is understanding. Consuming is just the first
 part of understanding, and it does not matter how the words get into my brain.
 
-There is a saying I heard somewhere that you will be the same person in five
-years as you are today, except for the people you meet and the books you read.
-It is usually credited to
-[Charlie "Tremendous" Jones](https://tremendousleadership.com/pages/charlie), a
-publisher and speaker who spent more than 50 years getting people to read.
-
-In a [2006 profile](https://www.leadernetwork.org/charlie_jones_february_06.htm)
-he called it his favorite saying, but I could not find where it first appeared.
-
-I like the saying because it is about connection, to people and to information.
-I count the books I listened to. I think a podcast counts a little on both
-sides, because you get the information and you get to know the people talking.
+When the saying talks about the books you read, I count the books I listened to.
+I think a podcast counts a little on both sides, because you get the information
+and you get to know the people talking.
 
 ## Reading as IO
 
@@ -117,8 +124,9 @@ fire comes, and I would rather read it before I need it.
 
 So why read?
 
-For me, what goes in is what I have to work with later, when it is time to build
-something or to write a post like this one.
+Back to the saying. The books I read and the people I meet now are what I will
+have to work with later, when it is time to build something or to write a post
+like this one.
 
 ## A briefing like Iron Man
 
@@ -134,7 +142,9 @@ That is what I mean by immersive. The words would be in my ears and in front of
 my eyes, and I would still have full access to the world outside.
 
 It would go both ways, input and output. In the middle of a briefing, Tony asks
-questions and tells JARVIS what to do.
+questions and tells JARVIS what to do. That is close to what I described in
+[The GUI Is Becoming an Output](/blog/gui-as-output-voice-as-input/), where the
+screen turns into the thing you read and what you ask for becomes the input.
 
 In 2020 I predicted that Apple's AR hardware would be
 [something between a VR headset and HoloLens](/blog/apple-chips-ar-glasses/). I
