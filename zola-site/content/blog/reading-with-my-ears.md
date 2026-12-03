@@ -1,13 +1,13 @@
 +++
 title = "Reading With My Ears"
 date = "2028-02-05"
-draft = true
-description = "I am not able to read a book for long hours, so I listen to audiobooks, and at work a program reads long documents to me. Understanding is what I am after, and consuming is just the first part of it. Next I want reading that feels like an Iron Man briefing, with the world still in view."
+description = "I am not able to read a book for long hours, so I listen to audiobooks, and at work a program reads long documents to me. Reading is my input, the same as it is for a program or an AI agent, and consuming is just the first part of understanding. Next I want reading that feels like an Iron Man briefing, with the world still in view."
 template = "blog-post.html"
 [taxonomies]
 categories = ["Human Systems"]
-tags = ["reading", "books", "audiobooks", "text-to-speech", "podcasts", "accessibility", "attention", "learning", "ar"]
+tags = ["reading", "books", "audiobooks", "text-to-speech", "podcasts", "accessibility", "attention", "learning", "agents", "quest-engine", "ar"]
 [extra]
+scheduled = true
 editorial_track = "human-systems"
 +++
 
@@ -28,7 +28,8 @@ books I read were religious ones, and my first long book came in high school.
 
 Fiction is my favorite thing to consume, but I take it in mostly through what I
 can see, in movies and shows. At some point I decided to stay away from fiction
-books, and I am not sure why. The last one I remember reading was C. S. Lewis's
+books, and I am not sure why. The last one I remember reading with my eyes was
+C. S. Lewis's
 [_The Chronicles of Narnia_](https://www.harpercollins.com/pages/narnia).
 
 My main way into books has been the audiobook. When I was younger you could get
@@ -66,12 +67,58 @@ publisher and speaker who spent more than 50 years getting people to read.
 
 In a [2006 profile](https://www.leadernetwork.org/charlie_jones_february_06.htm)
 he called it his favorite saying, but I could not find where it first appeared.
-In the same profile he said his monument was getting people to "read, think, and
-share." He also said, "Just reading is no good!"
 
 I like the saying because it is about connection, to people and to information.
 I count the books I listened to. I think a podcast counts a little on both
 sides, because you get the information and you get to know the people talking.
+
+## Reading as IO
+
+I picked up these audiobooks on a vacation in late 2026. This is how my list
+looked then, with the time left on each:
+
+- [_How to Be Good at Life_](https://www.penguinrandomhouse.com/books/785927/how-to-be-good-at-life-by-ben-meer/)
+  by Ben Meer, 3h 34m left
+- [_Influence, New and Expanded_](https://www.harpercollins.com/products/influence-new-and-expanded-robert-b-cialdini)
+  by Robert B. Cialdini, 20h 43m
+- [_AI Engineering_](https://www.oreilly.com/library/view/ai-engineering/9781098166298/)
+  by Chip Huyen, 10h 3m left
+- [_Crisis Engineering_](https://www.hachettebookgroup.com/titles/marina-nitze/crisis-engineering/9780306836862/?lens=balance)
+  by Marina Nitze, Matthew Weaver, and Mikey Dickerson, 4h 30m left
+
+All four are non-fiction, even though my last fiction book, Pierce Brown's
+[_Red Rising_](https://www.penguinrandomhouse.com/books/221552/red-rising-by-pierce-brown/),
+was excellent.
+
+I think of them as input. In software, IO means input and output. A program
+reads its input, does some work, and writes its output.
+
+In that
+[2006 profile](https://www.leadernetwork.org/charlie_jones_february_06.htm),
+Charlie Jones said his monument was getting people to "read, think, and share."
+Read is the input, share is the output, and thinking is the work in between. He
+also said, "Just reading is no good!"
+
+I know what input without output looks like. In
+[The MOOC Era Was All Exploration and No Action](/blog/mooc-era-exploration-without-action/),
+I wrote about years of online courses with almost no building.
+
+AI agents work the same way. Before an agent changes code, it reads files, docs,
+and search results, and what it writes depends on what it read. The agents that
+help me with this blog read
+[a rules file](/blog/safe-self-modification-for-agents/) and at least two of my
+older posts before they start drafting.
+
+In the [Quest Engine](/blog/quest-engine-introduction/), reading is part of
+Searching, the move that starts with "Understand before acting." One of its
+steps says to "crawl your domain (code, docs, people, systems)" and to "build
+the index before the fire." _Crisis Engineering_ is a field guide for when the
+fire comes, and I would rather read it before I need it.
+
+So why read?
+
+For me, what goes in is what I have to work with later, when it is time to build
+something or to write a post like this one.
 
 ## A briefing like Iron Man
 
@@ -85,6 +132,9 @@ can still see everything around him.
 
 That is what I mean by immersive. The words would be in my ears and in front of
 my eyes, and I would still have full access to the world outside.
+
+It would go both ways, input and output. In the middle of a briefing, Tony asks
+questions and tells JARVIS what to do.
 
 In 2020 I predicted that Apple's AR hardware would be
 [something between a VR headset and HoloLens](/blog/apple-chips-ar-glasses/). I
