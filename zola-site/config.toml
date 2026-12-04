@@ -118,7 +118,10 @@ feed_limit = 0
 # lean.org (Lean Enterprise Institute) timed out in PR Validation on both cited
 # Lean Lexicon pages (yokoten, poka-yoke) one run after they had passed, even though
 # both load in a browser; skip only those two pages.
+# www.oreilly.com returns 403 (bot protection) to automated link checkers even
+# though the cited AI Engineering book page loads in a browser; skip only that page.
 skip_prefixes = [
+    "https://www.oreilly.com/library/view/ai-engineering/9781098166298/",
     "https://www.lean.org/lexicon-terms/yokoten/",
     "https://www.lean.org/lexicon-terms/poka-yoke/",
     "https://academic.oup.com/qje/article/134/4/2085/5550760",

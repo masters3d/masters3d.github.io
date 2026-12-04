@@ -64,7 +64,7 @@ that!"
 A river works the same way. If you are in the water and you want to stay where
 you are, you have to swim upstream. Stop swimming and you do not stay put; you
 drift. Spanish has a refrán for exactly this,
-[_camarón que se duerme se lo lleva la corriente_](https://cvc.cervantes.es/lengua/refranero/ficha.aspx?Lng=0&Par=58319):
+[_camarón que se duerme se lo lleva la corriente_](https://revistaargos.cucsh.udg.mx/index.php/argos/article/view/212):
 the shrimp that falls asleep gets carried off by the current.
 
 Most of what I have built works like that. A skill I stop practicing gets rusty.
