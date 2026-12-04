@@ -40,7 +40,8 @@ books I read were religious ones, and my first long book came in high school.
 
 Fiction is my favorite thing to consume, but I take it in mostly through what I
 can see, in movies and shows. At some point I decided to stay away from fiction
-books, and I am not sure why. My most recent fiction book was Pierce Brown's
+books, and I am not sure why. As of 2026, my most recent fiction book was Pierce
+Brown's
 [_Red Rising_](https://www.penguinrandomhouse.com/books/221552/red-rising-by-pierce-brown/),
 and it was excellent.
 
