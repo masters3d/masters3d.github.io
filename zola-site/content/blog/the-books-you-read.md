@@ -40,9 +40,9 @@ books I read were religious ones, and my first long book came in high school.
 
 Fiction is my favorite thing to consume, but I take it in mostly through what I
 can see, in movies and shows. At some point I decided to stay away from fiction
-books, and I am not sure why. The last one I remember reading with my eyes was
-C. S. Lewis's
-[_The Chronicles of Narnia_](https://www.harpercollins.com/pages/narnia).
+books, and I am not sure why. My most recent fiction book was Pierce Brown's
+[_Red Rising_](https://www.penguinrandomhouse.com/books/221552/red-rising-by-pierce-brown/),
+and it was excellent.
 
 My main way into books has been the audiobook. When I was younger you could get
 them, but only on tape. My first one came after audiobooks moved online, and it
@@ -102,9 +102,7 @@ looked then, with the time left on each:
 - [_Crisis Engineering_](https://www.hachettebookgroup.com/titles/marina-nitze/crisis-engineering/9780306836862/?lens=balance)
   by Marina Nitze, Matthew Weaver, and Mikey Dickerson, 4h 30m left
 
-All four are non-fiction, even though my last fiction book, Pierce Brown's
-[_Red Rising_](https://www.penguinrandomhouse.com/books/221552/red-rising-by-pierce-brown/),
-was excellent.
+All four are non-fiction.
 
 I think of them as input. In software, IO means input and output. A program
 reads its input, does some work, and writes its output.
