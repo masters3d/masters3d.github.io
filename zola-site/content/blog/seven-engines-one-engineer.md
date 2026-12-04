@@ -1,13 +1,13 @@
 +++
 title = "Seven Engines, One Engineer"
 date = "2028-02-19"
-draft = true
 description = "Ben Meer draws a life as seven Life Engines (Physical Health, Emotions, Mind, Relationships, Career, Money, and Environment) and audits each one by how much energy it gives back. The word engine has meant a talent, a clever device, and a machine that turns energy into motion, and each sense fits part of his audit. The person running the audit is the engineer, though a life has more than one operator."
 template = "blog-post.html"
 [taxonomies]
 categories = ["Human Systems"]
 tags = ["quest-engine", "systems-thinking", "etymology", "engineering", "physical-health", "burnout", "motivation"]
 [extra]
+scheduled = true
 editorial_track = "human-systems"
 series = "quest-engine"
 related = ["drive-easy-to-remember-hard-to-map", "ingenio-the-engine-inside-engineering", "burnout-is-a-control-problem", "lost-twenty-percent-of-my-body-weight"]

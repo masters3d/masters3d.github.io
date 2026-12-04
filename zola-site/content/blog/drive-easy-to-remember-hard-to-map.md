@@ -1,13 +1,13 @@
 +++
 title = "DRIVE: Easy to Remember, Hard to Map"
 date = "2028-02-12"
-draft = true
 description = "Ben Meer's DRIVE turns a goal into a system in five steps: Define, Reverse Engineer, Implement, Validate, and Evolve. Read letter by letter against the Quest Engine, the steps do not line up with its three moves. Define is mostly Search, Reverse Engineer is a loop of its own, and Implement is only part of Drive. I think the acronym works as a memory tool and not as a map of the work."
 template = "blog-post.html"
 [taxonomies]
 categories = ["Human Systems"]
 tags = ["quest-engine", "search-drive-renew", "systems-thinking", "contextual-awareness", "feedback-loops", "self-similar"]
 [extra]
+scheduled = true
 editorial_track = "human-systems"
 series = "quest-engine"
 related = ["seven-engines-one-engineer", "i-am-often-wrong-and-the-quest-engine", "the-fractal-pattern-inside-the-quest-engine", "monitor-the-body-running-the-work"]
