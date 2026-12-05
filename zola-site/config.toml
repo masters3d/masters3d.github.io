@@ -121,7 +121,10 @@ feed_limit = 0
 # inc.com returned 403 to PR Validation on the cited Inc. article about Ben Meer's
 # life audit, even though the article is live and search engines index it at that
 # URL; skip only that article.
+# www.oreilly.com returns 403 (bot protection) to automated link checkers even
+# though the cited AI Engineering book page loads in a browser; skip only that page.
 skip_prefixes = [
+    "https://www.oreilly.com/library/view/ai-engineering/9781098166298/",
     "https://www.inc.com/marcel-schwantes/successful-at-work-but-struggling-everywhere-else-try-this-7-part-life-audit/91413992",
     "https://www.lean.org/lexicon-terms/yokoten/",
     "https://www.lean.org/lexicon-terms/poka-yoke/",
