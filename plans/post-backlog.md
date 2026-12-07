@@ -48,6 +48,7 @@ which the template shows once both posts are published
 | 65 | 2026-12-01 | U09 | Ten Years in Software Engineering | `ten-years-in-software-engineering` |
 | 5 | 2026-12-11 | B20 | PIE Theory: Being Seen Is Part of the Work | `pie-theory-being-seen-at-work` |
 | 72 | 2026-12-16 | U15 | Adding a Time Horizon | `adding-a-time-horizon` |
+| 73 | 2026-12-18 | U16 | An Engine Inside Each Mode | `an-engine-inside-each-mode` |
 | 6 | 2026-12-21 | B21 | Locus of Control at Work | `locus-of-control-at-work` |
 | 62 | 2027-01-02 | B88 | Measuring an agent beyond task completion | `measuring-an-agent-beyond-task-completion` |
 | 7 | 2027-01-09 | B22 | Seeking Is the Reward | `seeking-is-the-reward` |
@@ -229,6 +230,7 @@ date is a placeholder far enough out to keep the draft gate quiet.
 | U11 | Ben Meer's DRIVE (Define, Reverse Engineer, Implement, Validate, Evolve) from _How to Be Good at Life_, defined in his words and then read letter by letter against the Quest Engine. The mapping is murky: Define is mostly Search (the author guesses 80 percent), Reverse Engineer is mostly exploration and a loop of its own, Implement is only part of Drive (software implements and tests), Validate is part Drive and part Renew, and Evolve is Renew. An acronym is a friendly memory tool, but the word fixes the number and order of the steps, so it does not map the work. Also covers System Sunday as a one-person Sprintspective. A book analysis rather than a plan to practice, so it joins the end of the Release Schedule (#68) | Author's request, December 2026 | Human Systems | scheduled | `drive-easy-to-remember-hard-to-map` |
 | U12 | Ben Meer's 7 Life Engines and his audit (describe each engine at its best, rate it from draining to energizing, find ripple effects, focus on one and keep the rest at maintenance levels), defined in his words and then read against the question of what an engine is. The word's senses (ingenium as talent, a contrivance, a machine that turns energy into motion, and the engineer who operates it) each fit part of the audit; burnout in the 2010s shows the drag of ripple effects and the weight-loss group the lift. A book analysis, so it follows U11 in the Release Schedule (#69) | Author's request, December 2026 | Human Systems | scheduled | `seven-engines-one-engineer` |
 | U15 | Adding time horizons to the Quest Engine: operational short, tactical mid, and strategic long, with reflex and cosmic scales as examples of how the nested loops extend; human accountability for agent work and the symbolic spectrum. Defines a time-scale lens for the model and is scheduled in December (#72) | Author's request, December 2026 | Quest Engine | scheduled | `adding-a-time-horizon` |
+| U16 | A complete Search, Drive, Renew loop inside each mode, with one symbol per mode, the five Ws and How at each scale, local and larger Whys, and learning that changes subsequent loops. Follows the time-horizon post in December (#73) | Author's request, December 2026 | Quest Engine | scheduled | `an-engine-inside-each-mode` |
 
 ## Covered by Existing Posts
 
