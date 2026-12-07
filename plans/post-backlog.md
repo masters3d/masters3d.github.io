@@ -50,6 +50,8 @@ which the template shows once both posts are published
 | 72 | 2026-12-16 | U15 | Adding a Time Horizon | `adding-a-time-horizon` |
 | 73 | 2026-12-18 | U16 | An Engine Inside Each Mode | `an-engine-inside-each-mode` |
 | 6 | 2026-12-21 | B21 | Locus of Control at Work | `locus-of-control-at-work` |
+| 54 | 2026-12-23 | B70 | The objective function as the human-agent interface: reward signal, action space, value alignment | `objective-function-search-drive-renew` |
+| 25 | 2026-12-29 | B41 | The Fractal Pattern Inside the Quest Engine | `the-fractal-pattern-inside-the-quest-engine` |
 | 62 | 2027-01-02 | B88 | Measuring an agent beyond task completion | `measuring-an-agent-beyond-task-completion` |
 | 7 | 2027-01-09 | B22 | Seeking Is the Reward | `seeking-is-the-reward` |
 | 43 | 2027-01-16 | B83 | Agent memory in three tiers: short-term, long-term, and memory about learning | `agent-memory-short-long-and-meta` |
@@ -60,7 +62,6 @@ which the template shows once both posts are published
 | 10 | 2027-02-20 | B05 | The Sprintspective: One Loop for Looking Back and Planning Next | `sprintspective-one-loop` |
 | 53 | 2027-02-27 | B85 | Safe self-modification for agents: the goal, the grade, and the undo stay out of the agent's reach (combines B87) | `safe-self-modification-for-agents` |
 | 11 | 2027-03-06 | B06 | Open Guides Over Closed Answers | `open-guides-over-closed-answers` |
-| 54 | 2027-03-13 | B70 | The objective function as the human-agent interface: reward signal, action space, value alignment | `objective-function-search-drive-renew` |
 | 12 | 2027-03-20 | B08 | Promotion-Driven Development | `promotion-driven-development` |
 | 56 | 2027-03-27 | B71 | Anti-patterns in human-agent interaction and how to measure the interface | `anti-patterns-in-human-agent-interaction` |
 | 13 | 2027-04-03 | B09 | Overlapping Roles in Tech | `overlapping-roles-in-tech` |
@@ -78,7 +79,6 @@ which the template shows once both posts are published
 | 21 | 2027-06-26 | B30 | .NET Actor Systems and Testable Concurrency | `dotnet-actor-systems-and-testable-concurrency` |
 | 22 | 2027-07-03 | U02 | A Team Culture Where You Can Say "This Sucks" | `a-team-culture-where-you-can-say-this-sucks` |
 | 24 | 2027-07-10 | B40 | Kaizen and the Observe, Orient, Decide, Act Return Loop | `kaizen-and-the-observe-orient-decide-act-return-loop` |
-| 25 | 2027-07-17 | B41 | The Fractal Pattern Inside the Quest Engine | `the-fractal-pattern-inside-the-quest-engine` |
 | 26 | 2027-07-24 | B42 | Anti-Patterns Show Where the Loop Broke | `anti-patterns-show-where-the-loop-broke` |
 | 27 | 2027-07-31 | B50 | Career Quest Engineering, the 2021 Talk | `career-quest-engineering-2021-talk` |
 | 28 | 2027-08-07 | B07 | Conversation Formats Are Engineering Tools | `conversation-formats-fishbowl` |
