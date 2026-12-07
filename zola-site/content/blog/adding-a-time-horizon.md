@@ -1,13 +1,13 @@
 +++
 title = "Adding a Time Horizon"
-date = "2028-03-11"
-draft = true
+date = "2026-12-16"
 description = "Adding a time horizon to the Quest Engine gives Search, Drive, and Renew different names at operational, tactical, and strategic scales. The same pattern can extend from a reflex to a cosmic vision."
 template = "blog-post.html"
 [taxonomies]
 categories = ["Quest Engine"]
 tags = ["quest-engine", "search-drive-renew", "self-similar", "systems-thinking", "agents", "accountability"]
 [extra]
+scheduled = true
 editorial_track = "quest-engine"
 series = "quest-engine"
 related = ["the-fractal-pattern-inside-the-quest-engine", "objective-function-search-drive-renew", "quest-engine-building-high-agency-teams"]
@@ -19,10 +19,8 @@ both ask for a move I recognize: find out what is happening, do something about
 it, and use the result to make the next move better.
 
 That is [Search, Drive, and Renew](/blog/quest-engine-introduction/), the cycle
-of the Quest Engine. In
-[The Fractal Pattern Inside the Quest Engine](/blog/the-fractal-pattern-inside-the-quest-engine/),
-I described how that shape appears inside each pillar. Here I want to zoom along
-a different axis: time. What does the loop look like when the work lasts a
+of the Quest Engine. That shape appears inside each pillar. Here I want to zoom
+along a different axis: time. What does the loop look like when the work lasts a
 moment, weeks, or quarters?
 
 I use three horizons for the work in front of me: short, mid, and long. The
@@ -122,19 +120,19 @@ remain accountable for when agents do the work:
   truth and the relevance of the boundaries. What evidence did the agents miss?
   Is the question they were given the right one?
 
-  🔭 👁️ 📡 🛰️ 🎙️ 📐 📏 📷 📹
+  🔭 👁️ 📡 🛰️ 🎙️ 📐 📏 📷 📹 🔎 🧭
 
 - **Move, Actuation, Drive, Direct, Advance:** Own the momentum. Resolve
   deadlocks, make tradeoffs, and steer the work when parallel agents pull in
   different directions.
 
-  🕹️ 🧮 💻 🛠️ 🔨 🚀 🏎️ ⚡ 🚂 🚜 🏗️ ⛏️ 🪓 🪚 🚛 🛻 🚢 ⛴️
+  🕹️ 🧮 💻 🛠️ 🔨 🚀 🏎️ ⚡ 🚂 🚜 🏗️ ⛏️ 🪓 🪚 🚛 🛻 🚢 ⛴️ 🎯
 
 - **Adjust, Calibration, Audit, Renew, Transcend:** Own the decision to accept
   the result and change the system. Agents can report their checks, but humans
   bear the legal, financial, and moral consequences of the work.
 
-  🧘 🌅 ⚖️ 🔬 🧪 🧬 🧠 🩻 🏖️ ♻️
+  🧘 🌅 ⚖️ 🔬 🧪 🧬 🧠 🩻 🏖️ ♻️ 🔄 ✅
 
 The same responsibility crosses horizons. Approving a single change is not the
 same as accepting a quarter's strategy, and neither can be replaced by an agent
