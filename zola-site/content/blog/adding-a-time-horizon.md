@@ -103,41 +103,49 @@ carry it across the boundary. The larger loops also change the smaller ones: a
 new direction can change which tests matter and which friction is worth fixing.
 The shape repeats; the evidence and decisions do not become interchangeable.
 
-## The Human Anchor
+## Names, Symbols, and the Human Anchor
 
 Agents can search files, propose changes, run checks, and carry lessons into
 documentation. Delegation changes where the human spends attention, not who
 bears the consequences.
 
-- **Search and Scope:** Own the validity of the starting truth and the relevance
-  of the boundaries. What evidence did the agents miss? Is the question they
-  were given the right one?
-- **Drive and Direct:** Own the momentum. Resolve deadlocks, make tradeoffs, and
-  steer the work when parallel agents pull in different directions.
-- **Renew and Audit:** Own the decision to accept the result and change the
-  system. Agents can report their checks, but humans bear the legal, financial,
-  and moral consequences of the work.
+I keep using Search, Drive, and Renew because I want one word for each mode that
+I can use across all the horizons. The table gives each horizon its own names,
+but those three give me a common way to talk about the loop when I zoom in or
+out.
+
+The other names and the symbols help me see what each mode can mean. Here are
+the five names from each column, the emojis I associate with them, and what I
+remain accountable for when agents do the work:
+
+- **Detect, Sense, Search, Scope, Discover:** Own the validity of the starting
+  truth and the relevance of the boundaries. What evidence did the agents miss?
+  Is the question they were given the right one?
+
+  🔭 👁️ 📡 🛰️ 🎙️ 📐 📏 📷 📹
+
+- **Move, Actuation, Drive, Direct, Advance:** Own the momentum. Resolve
+  deadlocks, make tradeoffs, and steer the work when parallel agents pull in
+  different directions.
+
+  🕹️ 🧮 💻 🛠️ 🔨 🚀 🏎️ ⚡ 🚂 🚜 🏗️ ⛏️ 🪓 🪚 🚛 🛻 🚢 ⛴️
+
+- **Adjust, Calibration, Audit, Renew, Transcend:** Own the decision to accept
+  the result and change the system. Agents can report their checks, but humans
+  bear the legal, financial, and moral consequences of the work.
+
+  🧘 🌅 ⚖️ 🔬 🧪 🧬 🧠 🩻 🏖️ ♻️
 
 The same responsibility crosses horizons. Approving a single change is not the
 same as accepting a quarter's strategy, and neither can be replaced by an agent
 saying it is done. A human can delegate the search and ask for evidence; the
 judgment and accountability remain.
 
-## A Symbolic Spectrum
-
-The labels can change with the horizon, so I also think of the three positions
-as pools of symbols rather than a single required icon for each step.
-
-- **Detect, Sense, Search, Scope, Discover:** vision and sensing (🔭 👁️ 📡 🛰️
-  🎙️), and structure and measurement (📐 📏 📷 📹).
-- **Move, Actuation, Drive, Direct, Advance:** compute and play (🕹️ 🧮 💻), and
-  machinery and motion (🛠️ 🔨 🚀 🏎️ ⚡ 🚂 🚜 🏗️ ⛏️ 🪓 🪚 🚛 🛻 🚢 ⛴️).
-- **Adjust, Calibration, Audit, Renew, Transcend:** reflection and balance (🧘
-  🌅 ⚖️), science and truth (🔬 🧪 🧬 🧠 🩻), and rest and renewal (🏖️ ♻️).
-
-An icon can remind me of a position, but it does not prove the work happened.
-The test is still functional: did we find something out, act on a direction, and
-use the result to improve what comes next?
+What you call the three modes is up to you. There are many ways to name them at
+any level, and the emojis are options rather than required icons. A name or
+symbol can remind me of a position, but it does not prove the work happened. The
+test is still functional: did we find something out, act on a direction, and use
+the result to improve what comes next?
 
 _The time horizon gives me a way to ask that question at more than one scale.
 Sense, Actuation, and Calibration keep the work moving; Search, Drive, and Audit
