@@ -46,6 +46,12 @@ with its own knowing, acting, and improving moves. It also contains smaller
 engines, sometimes inside a single move. That is the self-referential part: zoom
 in on a phase and the three-part loop can appear again.
 
+The horizon names describe the same positions as the established pillars:
+Contextual Awareness for Search, Clear Strategy for Drive, and Systematic
+Improvement for Renew. A sub-pillar such as Adaptive Control can use feedback
+within Drive to steer an attempt; Calibration in the Renew position improves the
+system that will run the next loop.
+
 **Level 0: Basic.** A reflex can detect heat, move away, and settle into a new
 position. This is a model of the loop at its simplest, not a claim that the body
 consciously runs a checklist. Even a quick adjustment can involve repeated

@@ -24,7 +24,8 @@ Always read the issue, not only the spec.
 ## Release Schedule
 
 Posts go out weekly, on Saturdays from 2027, in this order, which is also the
-author's review order. Agent posts alternate with the others through the first
+author's review order. The Quest Engine track has an additional Wednesday run
+from January through March 2027. Agent posts alternate with the others through the first
 half of 2027, so every agent post is out in 2027 while its 2025 sources are
 still recent, and 2027 is not only about agents. Every draft keeps
 `draft = true` until the author reviews it. `scripts/check_upcoming_drafts.py` fails PR validation and
@@ -53,16 +54,28 @@ which the template shows once both posts are published
 | 54 | 2026-12-23 | B70 | The objective function as the human-agent interface: reward signal, action space, value alignment | `objective-function-search-drive-renew` |
 | 25 | 2026-12-29 | B41 | The Fractal Pattern Inside the Quest Engine | `the-fractal-pattern-inside-the-quest-engine` |
 | 62 | 2027-01-02 | B88 | Measuring an agent beyond task completion | `measuring-an-agent-beyond-task-completion` |
+| 24 | 2027-01-06 | B40 | Kaizen and the Observe, Orient, Decide, Act Return Loop | `kaizen-and-the-observe-orient-decide-act-return-loop` |
 | 7 | 2027-01-09 | B22 | Seeking Is the Reward | `seeking-is-the-reward` |
+| 26 | 2027-01-13 | B42 | Anti-Patterns Show Where the Loop Broke | `anti-patterns-show-where-the-loop-broke` |
 | 43 | 2027-01-16 | B83 | Agent memory in three tiers: short-term, long-term, and memory about learning | `agent-memory-short-long-and-meta` |
+| 34 | 2027-01-20 | B60 | Proactive curiosity: seek context before it is handed to you (first sub-pillar of Contextual Awareness) | `proactive-curiosity` |
 | 8 | 2027-01-23 | U04 | Reward Prediction Error: Dopamine Fires on the Surprise | `reward-prediction-error` |
+| 36 | 2027-01-27 | B61 | Cohesive narrative: turning scattered facts into one story a team can act on | `cohesive-narrative` |
 | 32 | 2027-01-30 | B31 | Software 3.0 Needs Engineering, Not Magic | `software-3-0-needs-engineering-not-magic` |
+| 38 | 2027-02-03 | B62 | Shared understanding as a practice with components, behaviors and checks | `shared-understanding-as-a-practice` |
 | 66 | 2027-02-06 | — | Pause, Scan, Sprint: The Beetle That Cannot See While It Runs | `pause-scan-sprint` |
+| 40 | 2027-02-10 | B63 | Challenge matching: fit the task to the skill so flow is possible | `challenge-matching-and-flow` |
 | 49 | 2027-02-13 | B84 | Meta-learning in four levels: learning about learning up to improving the improver | `meta-learning-four-levels` |
+| 42 | 2027-02-17 | B64 | Directed intentionality: choosing on purpose what not to do | `directed-intentionality` |
 | 10 | 2027-02-20 | B05 | The Sprintspective: One Loop for Looking Back and Planning Next | `sprintspective-one-loop` |
+| 44 | 2027-02-24 | B65 | Adaptive control: steering a plan as feedback arrives | `adaptive-control` |
 | 53 | 2027-02-27 | B85 | Safe self-modification for agents: the goal, the grade, and the undo stay out of the agent's reach (combines B87) | `safe-self-modification-for-agents` |
+| 46 | 2027-03-03 | B66 | Iterative integration: small changes merged often beat big batches | `iterative-integration` |
 | 11 | 2027-03-06 | B06 | Open Guides Over Closed Answers | `open-guides-over-closed-answers` |
+| 48 | 2027-03-10 | B67 | Deliberate practice for engineers: targeted, feedback-rich repetition | `deliberate-practice-for-engineers` |
+| 50 | 2027-03-17 | B68 | Update propagation: a lesson only counts once it reaches the docs, code and people | `update-propagation` |
 | 12 | 2027-03-20 | B08 | Promotion-Driven Development | `promotion-driven-development` |
+| 52 | 2027-03-24 | B69 | Measuring the three pillars: discovery, strategy and improvement metrics | `measuring-the-three-pillars` |
 | 56 | 2027-03-27 | B71 | Anti-patterns in human-agent interaction and how to measure the interface | `anti-patterns-in-human-agent-interaction` |
 | 13 | 2027-04-03 | B09 | Overlapping Roles in Tech | `overlapping-roles-in-tech` |
 | 57 | 2027-04-10 | B86 | Testing systems that change themselves: adaptive tests and emergent behavior | `testing-systems-that-change-themselves` |
@@ -78,30 +91,18 @@ which the template shows once both posts are published
 | 20 | 2027-06-19 | B25 | Philosophy, Manifesto, Principle, North Star | `philosophy-manifesto-principle-north-star` |
 | 21 | 2027-06-26 | B30 | .NET Actor Systems and Testable Concurrency | `dotnet-actor-systems-and-testable-concurrency` |
 | 22 | 2027-07-03 | U02 | A Team Culture Where You Can Say "This Sucks" | `a-team-culture-where-you-can-say-this-sucks` |
-| 24 | 2027-07-10 | B40 | Kaizen and the Observe, Orient, Decide, Act Return Loop | `kaizen-and-the-observe-orient-decide-act-return-loop` |
-| 26 | 2027-07-24 | B42 | Anti-Patterns Show Where the Loop Broke | `anti-patterns-show-where-the-loop-broke` |
 | 27 | 2027-07-31 | B50 | Career Quest Engineering, the 2021 Talk | `career-quest-engineering-2021-talk` |
 | 28 | 2027-08-07 | B07 | Conversation Formats Are Engineering Tools | `conversation-formats-fishbowl` |
 | 29 | 2027-08-14 | B13 | Remote Work Needs Context, Not Just Tools | `remote-work-needs-context-not-just-tools` |
 | 30 | 2027-08-21 | B15 | People Systems and the Hiring Pipeline | `people-systems-and-the-hiring-pipeline` |
 | 31 | 2027-08-28 | B27 | Resourcefulness, Agency, and Inheritance | `resourcefulness-agency-and-inheritance` |
 | 33 | 2027-09-04 | B43 | Individual Contributor Levels as Changing Scope | `individual-contributor-levels-as-changing-scope` |
-| 34 | 2027-09-11 | B60 | Proactive curiosity: seek context before it is handed to you (first sub-pillar of Contextual Awareness) | `proactive-curiosity` |
 | 35 | 2027-09-18 | B72 | Career levels depend on context: startup, enterprise, product, platform, and culture | `career-levels-depend-on-context` |
-| 36 | 2027-09-25 | B61 | Cohesive narrative: turning scattered facts into one story a team can act on | `cohesive-narrative` |
-| 38 | 2027-10-02 | B62 | Shared understanding as a practice with components, behaviors and checks | `shared-understanding-as-a-practice` |
 | 39 | 2027-10-09 | B78 | The overjustification effect: when rewards crowd out the reason you did the work | `overjustification-effect-at-work` |
-| 40 | 2027-10-16 | B63 | Challenge matching: fit the task to the skill so flow is possible | `challenge-matching-and-flow` |
 | 41 | 2027-10-23 | B73 | Motivation, ability, narrative: three forces in a career and what happens when one is missing | `motivation-ability-narrative` |
-| 42 | 2027-10-30 | B64 | Directed intentionality: choosing on purpose what not to do | `directed-intentionality` |
-| 44 | 2027-11-06 | B65 | Adaptive control: steering a plan as feedback arrives | `adaptive-control` |
 | 45 | 2027-11-13 | B75 | Level zero is an apprenticeship, a two-sided contract between the new engineer and the team | `level-zero-is-an-apprenticeship` |
-| 46 | 2027-11-20 | B66 | Iterative integration: small changes merged often beat big batches | `iterative-integration` |
 | 47 | 2027-11-27 | B79 | The regulation continuum: from external pressure to work that is yours | `the-regulation-continuum` |
-| 48 | 2027-12-04 | B67 | Deliberate practice for engineers: targeted, feedback-rich repetition | `deliberate-practice-for-engineers` |
-| 50 | 2027-12-11 | B68 | Update propagation: a lesson only counts once it reaches the docs, code and people | `update-propagation` |
 | 51 | 2027-12-18 | B80 | The progress principle: small visible wins renew purpose | `the-progress-principle` |
-| 52 | 2027-12-25 | B69 | Measuring the three pillars: discovery, strategy and improvement metrics | `measuring-the-three-pillars` |
 | 55 | 2028-01-01 | B74 | Juggling projects at different stages: one person, many projects, many people | `juggling-projects-at-different-stages` |
 | 59 | 2028-01-08 | B81 | Growth mindset as the base of mastery, by IC level | `growth-mindset-and-mastery` |
 | 61 | 2028-01-15 | B77 | Career success metrics, individual and organizational, and growth strategies | `career-success-metrics-individual-and-organizational` |
