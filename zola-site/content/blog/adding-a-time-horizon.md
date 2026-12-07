@@ -43,48 +43,65 @@ horizons are the useful focus here.
 
 These are not clocks that must tick on schedule. The durations are a way to
 orient, not a rule that says an audit must wait for the end of a week or a
-change in strategy must wait for a quarter. Each horizon has all three moves,
-and each can contain smaller loops. At Level 0, pulling a hand away from heat
-can be understood as Detect, Move, Adjust: a small reflex within a larger
-activity.
+change in strategy must wait for a quarter. Each row is a whole Quest Engine
+with its own knowing, acting, and improving moves. It also contains smaller
+engines, sometimes inside a single move. That is the self-referential part: zoom
+in on a phase and the three-part loop can appear again.
 
-Imagine a team using agents to change a service. At the short operational
-horizon, an agent senses a failing test and acts on it. Calibration asks what
-can make the system work better on the next pass: perhaps improving the test
-feedback or removing friction from the build. The improvement changes how the
-whole loop works rather than measuring one result. A passing test tells the team
-about that particular change, but does not settle the larger question.
+**Level 0: Basic.** A reflex can detect heat, move away, and settle into a new
+position. This is a model of the loop at its simplest, not a claim that the body
+consciously runs a checklist. Even a quick adjustment can involve repeated
+smaller feedback cycles: sense where the hand is, move it, and correct the
+position, then do it again as needed. Each cycle has its own signal, action, and
+adjustment. Level 0 is an example of how much smaller the pattern can go.
 
-At the mid horizon, over weeks, the team searches the code and requirements,
-drives the implementation, and audits what was built against what was requested.
-Passing tests help, but the audit also checks if they cover the behavior people
-need. A succession of green tests is not by itself proof that the right service
-was built.
+**Level 1: Short, operational.** Imagine a team using agents to change a
+service. An agent senses a failing test, acts by changing the code, and
+calibrates by improving how the work is done next time. That operational engine
+is a complete loop within the project.
 
-At the long horizon, across quarters, the scope is wider. The team examines the
-service boundary and the original goal for fit, directs work across projects,
-and renews its model of where the system is hard to change. Maybe the recurring
-failures point to a shared dependency rather than a series of unrelated bugs.
-That lesson has to reach the next plan, the instructions, and the people doing
-the work.
+Inside sensing, the agent can inspect a failure, try a hypothesis against the
+logs, and revise its understanding. Inside actuation, it can read a function,
+change it, and use a test result to refine the change. Those are two smaller
+engines within the operational one. Calibration can then improve the feedback
+path or remove friction from the build, tuning the whole loop rather than
+measuring the accuracy of one result.
+
+**Level 2: Mid, tactical.** Over weeks, the team searches the code and
+requirements, drives the implementation, and audits the result against what was
+requested. That is a complete project engine: the audit supplies lessons for the
+next search.
+
+During the search, each investigation can itself gather evidence, try an
+explanation, and revise it. During the drive, each change can run the
+operational Sense, Actuation, Calibration loop. Many such loops contribute to
+the project, but passing tests alone do not prove the right service was built.
+The audit also checks whether those tests cover the behavior people need.
+
+**Level 3: Long, strategic.** Across quarters, the team scopes the service
+boundary and starting truth, directs work across projects, and renews its mental
+model from the results. Those three moves make a strategic engine of their own.
+
+Scoping can contain several smaller engines: investigate a dependency, propose a
+boundary, and revise it after review; then repeat for another dependency.
+Directing the strategy can contain multiple tactical project engines, each
+searching, driving, and auditing its own work. If recurring failures point to a
+shared dependency, strategic renewal carries that lesson into the next plan, the
+instructions, and the people doing the work.
+
+**Level 4: Post-long, visionary.** At the outer edge, an engine could discover a
+new world or paradigm, advance it, and transcend the old system's limitations.
+Within that imagined journey, many strategic engines could scope, direct, and
+renew their own work; their projects would contain smaller engines in turn. At
+cosmic scales the process could span epochs and leave a baseline for future
+engines. This is an example of how far the pattern can extend, not the scale I
+need to manage in the team's day-to-day work.
 
 The small loops produce information for the larger ones, but they do not
 automatically add up to a better strategy. Someone has to notice the pattern and
 carry it across the boundary. The larger loops also change the smaller ones: a
 new direction can change which tests matter and which friction is worth fixing.
 The shape repeats; the evidence and decisions do not become interchangeable.
-
-Level 4 stretches the pattern outward: discover a new world or paradigm, advance
-it, and transcend the old system's limitations. At cosmic scales that could span
-epochs, with the system becoming a starting condition for future engines. This
-is a way to show that the loop can keep expanding, not a scale I need to manage
-in the team's day-to-day work.
-
-Renewal at the practical horizons is more than correcting an individual action.
-The team can change how the whole system searches and drives: improve the
-feedback path, remove repeated handoff friction, or update the instructions so
-the next run starts with what was learned. One action may be accurate; the
-larger question is whether the system is better able to work the next time.
 
 ## The Human Anchor
 
@@ -111,12 +128,12 @@ judgment and accountability remain.
 The labels can change with the horizon, so I also think of the three positions
 as pools of symbols rather than a single required icon for each step.
 
-- **Search, Scope, and intent:** vision and sensing (🔭 👁️ 📡 🛰️ 🎙️), and
-  structure and measurement (📐 📏 📷 📹).
-- **Drive, Direct, and momentum:** compute and play (🕹️ 🧮 💻), and machinery
-  and motion (🛠️ 🔨 🚀 🏎️ ⚡ 🚂 🚜 🏗️ ⛏️ 🪓 🪚 🚛 🛻 🚢 ⛴️).
-- **Renew, Audit, and transcendence:** reflection and balance (🧘 🌅 ⚖️),
-  science and truth (🔬 🧪 🧬 🧠 🩻), and rest and renewal (🏖️ ♻️).
+- **Detect, Sense, Search, Scope, Discover:** vision and sensing (🔭 👁️ 📡 🛰️
+  🎙️), and structure and measurement (📐 📏 📷 📹).
+- **Move, Actuation, Drive, Direct, Advance:** compute and play (🕹️ 🧮 💻), and
+  machinery and motion (🛠️ 🔨 🚀 🏎️ ⚡ 🚂 🚜 🏗️ ⛏️ 🪓 🪚 🚛 🛻 🚢 ⛴️).
+- **Adjust, Calibration, Audit, Renew, Transcend:** reflection and balance (🧘
+  🌅 ⚖️), science and truth (🔬 🧪 🧬 🧠 🩻), and rest and renewal (🏖️ ♻️).
 
 An icon can remind me of a position, but it does not prove the work happened.
 The test is still functional: did we find something out, act on a direction, and
