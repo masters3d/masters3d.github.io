@@ -25,6 +25,11 @@ all.
 
 I think the missing word is Calibration.
 
+[Adding a Time Horizon](/blog/adding-a-time-horizon/) names the operational loop
+Sense, Actuation, and Calibration, with Calibration improving how the whole
+system works. Here I want to test those names against robotics and software.
+Measurement calibration is only part of that broader improvement.
+
 That gives the loop a second set of names. Search is Perception, Drive is
 Actuation, and Renew is Calibration. In software the same three moves are Scope,
 Implement, and Refactor. Inside a single file they are Read, Write, and Edit.
