@@ -72,6 +72,24 @@ that just calls Prettier and markdownlint; the tools are pinned in
 so a PR whose blog Markdown is not correctly formatted (or fails lint) will fail
 the `validate` check.
 
+## Nightly external link check
+
+The Scheduled Link Check runs daily at 06:00 UTC and can also be started
+manually on the default branch. External link availability does not block PR
+validation or deployment. When the check fails, it creates one issue with the
+check output and assigns Copilot to investigate and propose a PR. Later
+failures are added as comments to that open issue; closing it allows a new
+issue to be created if failures recur.
+
+To enable assignment, add a repository Actions secret named
+`COPILOT_AGENT_TOKEN` containing a personal access token belonging to a user
+who can use Copilot cloud agent in this repository. A fine-grained token needs
+metadata read access and actions, contents, issues, and pull requests read and
+write access. A classic token needs the `repo` scope. See
+[GitHub's Copilot API documentation](https://docs.github.com/en/copilot/how-tos/use-copilot-agents/cloud-agent/use-cloud-agent-via-the-api).
+Without a working token, the issue is still created or updated, but the
+reporting step fails visibly and retries assignment on the next failed check.
+
 ## 🔎 Covert character check (required)
 
 Some model outputs hide a mark in characters a reader never sees: a zero-width
