@@ -1,22 +1,27 @@
 # Scheduled external link checker.
-# Catches links that break AFTER publication (third-party sites going down, URLs changing, etc.).
-# The PR validation catches broken links before merge; this catches post-publication link rot.
+# Catches broken external links without blocking PRs or deployments.
 #
-# Runs weekly on Monday at 06:00 UTC. Can also be triggered manually.
-# If it fails, open an issue and fix the broken link in a PR.
+# Runs daily at 06:00 UTC. Can also be triggered manually.
+# Failures are reported in one open issue and assigned to Copilot for a fix.
 name: Scheduled Link Check
 
 on:
   schedule:
-    - cron: "0 6 * * 1"  # Every Monday at 06:00 UTC
+    - cron: "0 6 * * *"  # Daily at 06:00 UTC
   # Allow manual trigger from the Actions tab
   workflow_dispatch:
 
 permissions:
   contents: read
+  issues: write
+
+concurrency:
+  group: scheduled-link-check
+  cancel-in-progress: false
 
 jobs:
   link-check:
+    if: github.ref == format('refs/heads/{0}', github.event.repository.default_branch)
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
@@ -28,13 +33,25 @@ jobs:
         with:
           tool: zola@0.19.2
 
+      - name: Test link checker
+        run: |
+          python3 scripts/zola_check.py --self-test
+          python3 -m unittest discover -s scripts -p 'test_report_link_check.py'
+
       - name: Check all external links
+        id: links
         # zola check validates every external URL in content files.
         # scripts/zola_check.py rechecks, with backoff, the links that got a server
         # error (5xx), rate limit (429) or no response, so only links that stay down fail.
-        # A non-zero exit code means at least one link is broken — fix it in a PR.
         run: |
+          set -o pipefail
           echo "Running scheduled external link check..."
-          python3 scripts/zola_check.py --self-test > /dev/null
-          python3 scripts/zola_check.py
+          python3 scripts/zola_check.py 2>&1 | tee "$RUNNER_TEMP/link-check.log"
           echo "✓ All external links are healthy"
+
+      - name: Report failure and assign Copilot
+        if: failure() && steps.links.outcome == 'failure'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          COPILOT_AGENT_TOKEN: ${{ secrets.COPILOT_AGENT_TOKEN }}
+        run: python3 scripts/report_link_check.py "$RUNNER_TEMP/link-check.log"
