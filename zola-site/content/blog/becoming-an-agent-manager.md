@@ -1,12 +1,13 @@
 +++
 title = "Becoming an Agent Manager"
-date = "2026-12-11"
+date = "2026-12-26"
 description = "A year of daily work with AI agents left me with a manager's habits: padding estimates, asking for reports, chasing ETAs, and asking what would help. The half of management that supports the work carries over to agents. The half that supports people does not, which may be part of why taking all the credit feels odd."
 template = "blog-post.html"
 [taxonomies]
 categories = ["Human Systems"]
 tags = ["agents", "management", "career-growth", "motivation", "judgment", "ai-development"]
 [extra]
+scheduled = true
 editorial_track = "human-systems"
 related = ["agents-are-taking-the-drive", "why-doc-how-doc-steering-agents-from-the-middle", "one-year-after-opus-4-5", "joy-freedom-motivation-matz-quest-engine", "bicycle-of-the-mind-fast-slow-agents", "overlapping-roles-in-tech", "humans-and-agents-on-one-team", "the-progress-principle", "juggling-projects-at-different-stages"]
 +++

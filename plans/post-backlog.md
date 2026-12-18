@@ -52,6 +52,7 @@ which the template shows once both posts are published
 | 73 | 2026-12-18 | U16 | An Engine Inside Each Mode | `an-engine-inside-each-mode` |
 | 6 | 2026-12-21 | B21 | Locus of Control at Work | `locus-of-control-at-work` |
 | 54 | 2026-12-23 | B70 | The objective function as the human-agent interface: reward signal, action space, value alignment | `objective-function-search-drive-renew` |
+| 78 | 2026-12-26 | U21 | Becoming an Agent Manager | `becoming-an-agent-manager` |
 | 25 | 2026-12-29 | B41 | The Fractal Pattern Inside the Quest Engine | `the-fractal-pattern-inside-the-quest-engine` |
 | 62 | 2027-01-02 | B88 | Measuring an agent beyond task completion | `measuring-an-agent-beyond-task-completion` |
 | 24 | 2027-01-06 | B40 | Kaizen and the Observe, Orient, Decide, Act Return Loop | `kaizen-and-the-observe-orient-decide-act-return-loop` |
@@ -234,6 +235,7 @@ date is a placeholder far enough out to keep the draft gate quiet.
 | U15 | Adding time horizons to the Quest Engine: operational short, tactical mid, and strategic long, with reflex and cosmic scales as examples of how the nested loops extend; human accountability for agent work and the symbolic spectrum. Defines a time-scale lens for the model and is scheduled in December (#72) | Author's request, December 2026 | Quest Engine | scheduled | `adding-a-time-horizon` |
 | U16 | A complete Search, Drive, Renew loop inside each mode, with one symbol per mode, the five Ws and How at each scale, local and larger Whys, and learning that changes subsequent loops. Follows the time-horizon post in December (#73) | Author's request, December 2026 | Quest Engine | scheduled | `an-engine-inside-each-mode` |
 | U17 | Sensing, acting, and controlling as overlapping functions of Search, Drive, and Renew: each mode has a dominant purpose but needs all three. Distinguishes steering during a run from improvement across runs and revisits the tiger beetle without assuming it learns a new hunting strategy. Scheduled for the Quest Engine's extra Wednesday run in March 2027 (#74) | Author's request, issue #143 | Quest Engine | scheduled | `sensors-actuators-controllers` |
+| U21 | Becoming an agent manager: a year of daily work with AI agents, from one terminal to fourteen grouped into small software factories, left a manager's habits (padding estimates, asking for HTML reports, chasing ETAs, asking what would help). The half of management that supports the work carries over to agents and the half that supports people does not, which may be part of why taking all the credit feels odd. Author's own experience, so it is in the Release Schedule (#78, the open Saturday 2026-12-26 slot, which keeps its July, October, and last-month references to earlier posts accurate) | Author's request, issue #147 | Human Systems | scheduled | `becoming-an-agent-manager` |
 
 ## Covered by Existing Posts
 
