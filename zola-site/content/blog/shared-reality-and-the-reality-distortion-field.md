@@ -1,13 +1,13 @@
 +++
 title = "Shared Reality and the Reality Distortion Field"
 date = "2028-03-04"
-draft = true
 description = "In 1981 Andy Hertzfeld told his manager that the Macintosh schedule was crazy. Bud Tribble agreed in a whisper and said Steve Jobs had a reality distortion field. Social psychology calls what the field works on shared reality, the experience that what we believe is shared by people we trust. A leader can move what a team believes it can do. The work left, the calendar, and the physics do not move with it, so I think the design is to let the field set the ambition and keep it away from the measurements."
 template = "blog-post.html"
 [taxonomies]
 categories = ["Engineering Systems"]
 tags = ["shared-reality", "shared-understanding", "leadership", "estimation", "planning", "psychological-safety", "steve-jobs", "apple"]
 [extra]
+scheduled = true
 editorial_track = "engineering-systems"
 related = ["understand-then-execute", "a-team-culture-where-you-can-say-this-sucks", "if-everything-is-a-sev-2-nothing-is", "shared-understanding-as-a-practice", "iterative-integration", "seeking-is-the-reward"]
 +++
