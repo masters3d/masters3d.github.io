@@ -1,13 +1,13 @@
 +++
 title = "Trust in Depth and the Quest Engine"
 date = "2028-03-18"
-draft = true
 description = "AWS's Scope, Know, Bound, and Observe layers expose what Search, Drive, and Renew need around them before an agent can safely act on its own."
 template = "blog-post.html"
 [taxonomies]
 categories = ["Software Engineering"]
 tags = ["quest-engine", "agents", "ai-safety", "governance", "search-drive-renew"]
 [extra]
+scheduled = true
 editorial_track = "software-engineering"
 related = ["quest-engine-introduction", "objective-function-search-drive-renew", "safe-self-modification-for-agents", "measuring-an-agent-beyond-task-completion"]
 +++
