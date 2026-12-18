@@ -111,6 +111,7 @@ which the template shows once both posts are published
 | 67 | 2028-02-05 | U10 | The Books You Read | `the-books-you-read` |
 | 68 | 2028-02-12 | U11 | DRIVE: Easy to Remember, Hard to Map | `drive-easy-to-remember-hard-to-map` |
 | 69 | 2028-02-19 | U12 | Seven Engines, One Engineer | `seven-engines-one-engineer` |
+| 77 | 2028-04-01 | U20 | Progressive Sequencing: Building the Next Step | `progressive-sequencing-building-the-next-step` |
 
 ## Engineering Systems
 
@@ -232,6 +233,7 @@ date is a placeholder far enough out to keep the draft gate quiet.
 | U12 | Ben Meer's 7 Life Engines and his audit (describe each engine at its best, rate it from draining to energizing, find ripple effects, focus on one and keep the rest at maintenance levels), defined in his words and then read against the question of what an engine is. The word's senses (ingenium as talent, a contrivance, a machine that turns energy into motion, and the engineer who operates it) each fit part of the audit; burnout in the 2010s shows the drag of ripple effects and the weight-loss group the lift. A book analysis, so it follows U11 in the Release Schedule (#69) | Author's request, December 2026 | Human Systems | scheduled | `seven-engines-one-engineer` |
 | U15 | Adding time horizons to the Quest Engine: operational short, tactical mid, and strategic long, with reflex and cosmic scales as examples of how the nested loops extend; human accountability for agent work and the symbolic spectrum. Defines a time-scale lens for the model and is scheduled in December (#72) | Author's request, December 2026 | Quest Engine | scheduled | `adding-a-time-horizon` |
 | U16 | A complete Search, Drive, Renew loop inside each mode, with one symbol per mode, the five Ws and How at each scale, local and larger Whys, and learning that changes subsequent loops. Follows the time-horizon post in December (#73) | Author's request, December 2026 | Quest Engine | scheduled | `an-engine-inside-each-mode` |
+| U20 | Progressive sequencing as a way to identify an unclear blocker, choose a testable next step, and revise the path toward a goal. Extends the stairs and scaffolding in `leverage-and-the-stairs-you-build` to learning, asynchronous coordination, and safe forward progress | Author's request, issue #155 | Engineering Systems | draft | `progressive-sequencing-building-the-next-step` |
 
 ## Covered by Existing Posts
 
