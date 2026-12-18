@@ -1,13 +1,13 @@
 +++
 title = "Sensors, Actuators, Controllers"
-date = "2028-03-11"
-draft = true
+date = "2027-03-31"
 description = "Sensing, acting, and controlling each need the other two. The mode names the purpose of the work, while learning can improve how the whole loop runs."
 template = "blog-post.html"
 [taxonomies]
 categories = ["Quest Engine"]
 tags = ["quest-engine", "search-drive-renew", "feedback-loops", "systems-thinking", "tiger-beetle"]
 [extra]
+scheduled = true
 editorial_track = "quest-engine"
 series = "quest-engine"
 related = ["quest-engine-introduction", "an-engine-inside-each-mode", "pause-scan-sprint", "adaptive-control"]
