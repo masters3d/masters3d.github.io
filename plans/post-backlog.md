@@ -77,6 +77,7 @@ which the template shows once both posts are published
 | 12 | 2027-03-20 | B08 | Promotion-Driven Development | `promotion-driven-development` |
 | 52 | 2027-03-24 | B69 | Measuring the three pillars: discovery, strategy and improvement metrics | `measuring-the-three-pillars` |
 | 56 | 2027-03-27 | B71 | Anti-patterns in human-agent interaction and how to measure the interface | `anti-patterns-in-human-agent-interaction` |
+| 74 | 2027-03-31 | U17 | Sensors, Actuators, Controllers | `sensors-actuators-controllers` |
 | 13 | 2027-04-03 | B09 | Overlapping Roles in Tech | `overlapping-roles-in-tech` |
 | 57 | 2027-04-10 | B86 | Testing systems that change themselves: adaptive tests and emergent behavior | `testing-systems-that-change-themselves` |
 | 14 | 2027-04-17 | B10 | Types of Engineering Documentation | `types-of-engineering-documentation` |
@@ -232,6 +233,7 @@ date is a placeholder far enough out to keep the draft gate quiet.
 | U12 | Ben Meer's 7 Life Engines and his audit (describe each engine at its best, rate it from draining to energizing, find ripple effects, focus on one and keep the rest at maintenance levels), defined in his words and then read against the question of what an engine is. The word's senses (ingenium as talent, a contrivance, a machine that turns energy into motion, and the engineer who operates it) each fit part of the audit; burnout in the 2010s shows the drag of ripple effects and the weight-loss group the lift. A book analysis, so it follows U11 in the Release Schedule (#69) | Author's request, December 2026 | Human Systems | scheduled | `seven-engines-one-engineer` |
 | U15 | Adding time horizons to the Quest Engine: operational short, tactical mid, and strategic long, with reflex and cosmic scales as examples of how the nested loops extend; human accountability for agent work and the symbolic spectrum. Defines a time-scale lens for the model and is scheduled in December (#72) | Author's request, December 2026 | Quest Engine | scheduled | `adding-a-time-horizon` |
 | U16 | A complete Search, Drive, Renew loop inside each mode, with one symbol per mode, the five Ws and How at each scale, local and larger Whys, and learning that changes subsequent loops. Follows the time-horizon post in December (#73) | Author's request, December 2026 | Quest Engine | scheduled | `an-engine-inside-each-mode` |
+| U17 | Sensing, acting, and controlling as overlapping functions of Search, Drive, and Renew: each mode has a dominant purpose but needs all three. Distinguishes steering during a run from improvement across runs and revisits the tiger beetle without assuming it learns a new hunting strategy. Scheduled for the Quest Engine's extra Wednesday run in March 2027 (#74) | Author's request, issue #143 | Quest Engine | scheduled | `sensors-actuators-controllers` |
 
 ## Covered by Existing Posts
 

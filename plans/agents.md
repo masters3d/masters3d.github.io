@@ -160,8 +160,8 @@
     credited to X, but [Monticello lists it as spurious](...)").
   - In the PR description, list each citation added or changed with its link
     so the author can review them in one place.
-  - The link checker must still pass. CI runs `zola check` through
-    `scripts/zola_check.py`, which rechecks links that got a server error
+  - The nightly link checker runs `zola check` through `scripts/zola_check.py`,
+    which rechecks links that got a server error
     (5xx), rate limit (429) or no response, and checks a GitHub file page
     that keeps failing on raw.githubusercontent.com. So do not skip a link
     for a one-off failure of that kind. If a valid source host keeps failing
