@@ -1,6 +1,6 @@
 +++
 title = "Deliberate Practice for Engineers"
-date = "2027-12-04"
+date = "2027-03-10"
 description = "Deliberate Practice turns improvement into a repeated engineering routine. It sorts behavior into do less, keep doing, and do more, then uses patterns rather than isolated incidents to guide change."
 template = "blog-post.html"
 [taxonomies]

@@ -1,6 +1,6 @@
 +++
 title = "Challenge Matching and Flow"
-date = "2027-10-16"
+date = "2027-02-10"
 description = "Challenge Matching fits the work to the skill available, with enough stretch to create flow. Too much challenge creates anxiety, too little creates boredom, and the useful channel sits between them."
 template = "blog-post.html"
 [taxonomies]
@@ -19,16 +19,17 @@ is narrower: hard enough to stretch, bounded enough to move.
 
 Challenge Matching is the first sub-pillar of Clear Strategy. It is the active
 synchronization of capability and demand so flow becomes possible.
-Csikszentmihalyi's flow theory names the core condition: challenge and skill
-need to be balanced. The Quest Engine version treats that balance as an
-engineering responsibility, not a lucky mood.
+[Mihaly Csikszentmihalyi's flow theory](https://searchworks.stanford.edu/view/10017138)
+identifies challenge-skill balance as one condition for flow. The Quest Engine
+version treats that balance as an engineering responsibility, not a lucky mood.
 
 ## The flow channel
 
 The components start with challenge-skill balance. Too hard means the challenge
 exceeds skill by enough that the engineer cannot form a path. Too easy means
 skill exceeds challenge so much that attention drains away. Just right means the
-challenge slightly exceeds skill, creating growth without overwhelm.
+challenge stretches skill without overwhelm. This is a guide for discussion, not
+a guarantee that an assignment will produce flow.
 
 The second component is continuous task calibration. If the challenge is too
 high, simplify the work, pair the engineer, add training, reduce scope, or split

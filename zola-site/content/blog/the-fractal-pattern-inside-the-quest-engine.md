@@ -1,6 +1,6 @@
 +++
 title = "The Fractal Pattern Inside the Quest Engine"
-date = "2027-07-17"
+date = "2026-12-29"
 description = "The Quest Engine repeats because the same three-beat shape appears inside every pillar. The content changes at each level, but the pattern remains: know, act, and improve."
 template = "blog-post.html"
 [taxonomies]
@@ -90,13 +90,21 @@ the smaller cycle. The label is relative to the frame.
 
 The source file places an Objective Function above the operational cycle. It
 defines success criteria. For humans, the related language is Mastery, Autonomy,
-and Purpose. For agents, it becomes reward signal, action space, and value
-alignment.
+and Purpose. [The Why Behind the How](/blog/quest-engine-the-why/) connects
+those motivations to the loop: Search asks what is worth getting better at,
+Drive needs room to act, and Renew checks whether the work still matters. For
+agents, the corresponding questions concern reward signal, action space, and
+value alignment.
 
 That layer also has the same shape: Search, Drive, Renew. Search asks what
 better looks like. Drive asks what can be controlled. Renew asks whether the
 system is still optimizing for the right thing. Again, the content is different,
 but the positions are familiar.
+
+The outer Why and the operational How are different frames, even though the
+names repeat. A person's reason to learn is not the same thing as an agent
+searching a log. The two can support each other when the task gives the person
+room to understand and exercise judgment.
 
 This is the part that makes the framework more than a three-step checklist. A
 checklist can tell you what comes next once. A self-similar structure can orient

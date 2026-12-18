@@ -1,6 +1,6 @@
 +++
 title = "The Objective Function Is the Human-Agent Interface"
-date = "2027-03-13"
+date = "2026-12-23"
 description = "An objective function answers what better means. In human-agent work, that answer has to connect human intent to reward signals, action spaces, and value alignment."
 template = "blog-post.html"
 [taxonomies]
@@ -23,10 +23,11 @@ that work is worth doing and how the loop knows whether it is moving in the
 right direction.
 
 For a person, the answer is felt as intrinsic motivation: mastery, autonomy, and
-purpose. For an agent, the answer has to be specified through reward signals,
-action spaces, and alignment constraints. Human-agent collaboration becomes
-difficult because those two versions have to meet without pretending they are
-the same thing.
+purpose. [The Why Behind the How](/blog/quest-engine-the-why/) maps those to
+Search, Drive, and Renew. For an agent, the answer has to be specified through
+reward signals, action spaces, and alignment constraints. Human-agent
+collaboration becomes difficult because those two versions have to meet without
+pretending they are the same thing.
 
 ## Search: What Does Better Mean?
 

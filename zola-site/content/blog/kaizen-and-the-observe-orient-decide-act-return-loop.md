@@ -1,6 +1,6 @@
 +++
 title = "Kaizen and the Observe, Orient, Decide, Act Return Loop"
-date = "2027-07-10"
+date = "2027-01-06"
 description = "Systematic Improvement is the return path of the Quest Engine. Kaizen gives it the discipline of change for the better, and Boyd's loop shows why improvement has to feed the next observation."
 template = "blog-post.html"
 [taxonomies]
@@ -15,9 +15,10 @@ related = ["action-feedback-adjustment", "sprintspective-one-loop", "iterative-i
 
 The source slide deck for Systematic Improvement opens with Kaizen: Japanese
 `kai` for change plus `zen` for good or better. Change for the better. A few
-slides later it maps John Boyd's Observe, Orient, Decide, Act loop onto the
-framework and says Systematic Improvement is the feedback arc from Act back to
-Observe. That is the part I want to keep separate from the broader
+slides later it maps
+[John Boyd's Observe, Orient, Decide, Act loop](https://www.ausairpower.net/APA-Boyd-Papers.html)
+onto the framework and says Systematic Improvement is the feedback arc from Act
+back to Observe. That is the part I want to keep separate from the broader
 [Quest Engine introduction](/blog/quest-engine-introduction/). The introduction
 explains the cycle. This post is about the return path.
 
@@ -66,6 +67,11 @@ phase. Clear Strategy is the acting phase. Systematic Improvement is not a
 second action phase. It is the work that upgrades what can be known next time.
 It compares expected state to actual state, finds the pattern, and makes the new
 state durable enough to be part of future context.
+
+Feedback also belongs inside Clear Strategy: Adaptive Control uses a signal to
+steer work while it is moving. Systematic Improvement asks what the system
+should retain or change for the next cycle. The same result can serve both, but
+steering an attempt and improving the process are different jobs.
 
 The source deck makes this concrete through three sub-pillars. Iterative
 Integration asks, "Is this still true?" Deliberate Practice asks, "How do we
