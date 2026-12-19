@@ -116,6 +116,9 @@ which the template shows once both posts are published
 | 70 | 2028-02-26 | U13 | Perception, Actuation, Calibration | `perception-actuation-calibration` |
 | 71 | 2028-03-04 | U14 | Shared Reality and the Reality Distortion Field | `shared-reality-and-the-reality-distortion-field` |
 | 75 | 2028-03-18 | U18 | Trust in Depth and the Quest Engine | `trust-in-depth-and-the-quest-engine` |
+| 76 | 2028-03-25 | U19 | Scouts, Builders, Settlers | `scouts-builders-settlers` |
+| 77 | 2028-04-01 | U22 | Software Factories Need a Why | `software-factories-need-a-why` |
+| 79 | 2028-04-08 | U20 | Progressive Sequencing: Building the Next Step | `progressive-sequencing-building-the-next-step` |
 
 ## Engineering Systems
 
@@ -242,6 +245,7 @@ date is a placeholder far enough out to keep the draft gate quiet.
 | U17 | Sensing, acting, and controlling as overlapping functions of Search, Drive, and Renew: each mode has a dominant purpose but needs all three. Distinguishes steering during a run from improvement across runs and revisits the tiger beetle without assuming it learns a new hunting strategy. Scheduled for the Quest Engine's extra Wednesday run in March 2027 (#74) | Author's request, issue #143 | Quest Engine | scheduled | `sensors-actuators-controllers` |
 | U18 | AWS's Trust in Depth compared with Search, Drive, and Renew: Scope, Know, Bound, and Observe expose gaps in enforceable permissions, agent identity, account-specific prerequisites, and independent evidence. Uses the offboarding example and distinguishes proposed checks from implemented controls. Author approved; scheduled at the end of the queue (#75, 2028-03-18) | Author's request, issue #145; Shawn Bice's AWS post, October 15, 2026 | Software Engineering | scheduled | `trust-in-depth-and-the-quest-engine` |
 | U21 | Becoming an agent manager: a year of daily work with AI agents, from one terminal to fourteen grouped into small software factories, left a manager's habits (padding estimates, asking for HTML reports, chasing ETAs, asking what would help). The half of management that supports the work carries over to agents and the half that supports people does not, which may be part of why taking all the credit feels odd. Author's own experience, so it is in the Release Schedule (#78, the open Saturday 2026-12-26 slot, which keeps its July, October, and last-month references to earlier posts accurate) | Author's request, issue #147 | Human Systems | scheduled | `becoming-an-agent-manager` |
+| U22 | Software factories as a repeatable system for producing software, connected to the ingenio mill, the Quest Engine, and INGENIO-1's missing Why. Distinct from development versus production and the path from manual to self-sustaining work | Author's request, December 2026 | Software Engineering | draft | `software-factories-need-a-why` |
 
 ## Covered by Existing Posts
 
