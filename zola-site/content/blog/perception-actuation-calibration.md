@@ -1,6 +1,6 @@
 +++
 title = "Perception, Actuation, Calibration"
-date = "2028-03-11"
+date = "2028-02-26"
 draft = true
 description = "Search, Drive, and Renew are human words. Robotics names the same three moves Perception, Actuation, and Calibration. Software names them Scope, Implement, and Refactor, and an agent's file tools name them Read, Write, and Edit. Each move changes something different, and the third checks the system against a standard the system did not make."
 template = "blog-post.html"
