@@ -1,6 +1,6 @@
 +++
 title = "Software Factories Need a Why"
-date = "2028-02-26"
+date = "2028-04-01"
 draft = true
 description = "A software factory can turn specifications into tested changes, but a fast pipeline still needs a purpose and feedback from the people using its output. The Quest Engine offers a way to connect the work of making software to the work of improving the system that makes it."
 template = "blog-post.html"
