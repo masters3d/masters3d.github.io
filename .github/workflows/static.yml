@@ -78,12 +78,12 @@ jobs:
           tool: zola@0.19.2
       
       - name: Validate site before build
-        # Rechecks links that got a server error, rate limit or no response
-        # before failing; see scripts/zola_check.py.
+        # External link availability is checked separately by the nightly workflow.
         run: |
-          echo "Running Zola check to validate templates and content..."
-          python3 scripts/zola_check.py --self-test > /dev/null
-          python3 scripts/zola_check.py
+          grep -q '^skip_prefixes = \[' zola-site/config.toml
+          sed '/^skip_prefixes = \[/a\    "http://",\n    "https://",' zola-site/config.toml > "$RUNNER_TEMP/zola-internal-check.toml"
+          cd zola-site
+          zola -c "$RUNNER_TEMP/zola-internal-check.toml" check
           
       - name: Build Zola site
         run: |
