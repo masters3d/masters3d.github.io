@@ -125,16 +125,19 @@ the skill is structural** (until it runs without effort, freeing your attention
 for the next step up).
 
 The same geometry shows up in information design as
-[progressive disclosure](https://en.wikipedia.org/wiki/Progressive_disclosure):
-**reveal complexity only when the learner or user is ready for it.** Don't show
-every setting on the first screen. Don't introduce exceptions before the rule.
-Don't hand someone the full map before they know how to walk. A well-designed
-tutorial starts with the simplest working example (just enough to get something
-running) and defers edge cases, advanced options, and error handling until the
-learner has internalized the foundation. A good CLI tool has sensible defaults
-that hide every option you don't need right now, with a `--help` flag that
-reveals more only when you ask. Each of these is a correctly sized step. The
-complexity didn't disappear (it was deferred to the stair where it belongs).
+[progressive disclosure](https://worrydream.com/refs/Smith_DC_1982_-_Designing_the_Star_User_Interface.pdf).
+In their 1982 paper on the Xerox Star interface, David Canfield Smith and
+coauthors describe property sheets that show the properties of the selected
+object, revealing complexity when it is needed. **The idea is to reveal
+complexity only when the learner or user is ready for it.** Don't show every
+setting on the first screen. Don't introduce exceptions before the rule. Don't
+hand someone the full map before they know how to walk. A well-designed tutorial
+starts with the simplest working example (just enough to get something running)
+and defers edge cases, advanced options, and error handling until the learner
+has internalized the foundation. A good CLI tool has sensible defaults that hide
+every option you don't need right now, with a `--help` flag that reveals more
+only when you ask. Each of these is a correctly sized step. The complexity
+didn't disappear (it was deferred to the stair where it belongs).
 
 This is why good documentation starts with a Quick Start, moves to a Concepts
 guide, and only then dives into a full Reference. The Quick Start is not a
