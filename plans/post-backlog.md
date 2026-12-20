@@ -121,6 +121,7 @@ which the template shows once both posts are published
 | 79 | 2028-04-08 | U20 | Progressive Sequencing: Building the Next Step | `progressive-sequencing-building-the-next-step` |
 | 80 | 2028-04-15 | U13 | Perception, Actuation, Calibration | `perception-actuation-calibration` |
 | 77 | 2028-04-22 | U22 | Software Factories Need a Why | `software-factories-need-a-why` |
+| 82 | 2028-04-29 | U24 | Thinking in Systems Meets the Quest Engine | `thinking-in-systems-and-the-quest-engine` |
 
 ## Engineering Systems
 
@@ -251,6 +252,7 @@ date is a placeholder far enough out to keep the draft gate quiet.
 | U21 | Becoming an agent manager: a year of daily work with AI agents, from one terminal to fourteen grouped into small software factories, left a manager's habits (padding estimates, asking for HTML reports, chasing ETAs, asking what would help). The half of management that supports the work carries over to agents and the half that supports people does not, which may be part of why taking all the credit feels odd. Author's own experience, so it is in the Release Schedule (#78, the open Saturday 2026-12-26 slot, which keeps its July, October, and last-month references to earlier posts accurate) | Author's request, issue #147 | Human Systems | scheduled | `becoming-an-agent-manager` |
 | U22 | Software factories as a repeatable system for producing software, connected to the ingenio mill, the Quest Engine, and INGENIO-1's missing Why. Distinct from development versus production and the path from manual to self-sustaining work. Scheduled for 2028-04-22 (#77) | Author's request, December 2026 | Software Engineering | scheduled | `software-factories-need-a-why` |
 | U23 | _Crisis Engineering_ (Nitze, Weaver, Dickerson) read against the severity ladder: Layer Aleph's five indicators of crisis (fundamental surprise, failed sensemaking, core function stops, visibility, rigid deadline), a crisis as the window when the human part of a system can change, a broken map versus an incident runbook, and using the window instead of only restoring service. Replaces closed PR #152. Author approved; scheduled for 2028-03-11 (#81), the first open Saturday after the posts it links inline (`the-books-you-read` 2028-02-05, `shared-reality-and-the-reality-distortion-field` 2028-03-04) | Author's request, issue #151 | Engineering Systems | scheduled | `crisis-engineering` |
+| U24 | Donella Meadows's _Thinking in Systems_: stocks accumulate, flows change them, and feedback connects system state to decisions about those flows. Compare this system-dynamics lens with the Quest Engine's short, mid, and long horizons; they share repeated feedback and learning, but stocks/flows describe system behavior while Search/Drive/Renew describe work modes. Draft for author review; joins the Release Schedule (#82) | Author's request, issue #162 | Engineering Systems | draft | `thinking-in-systems-and-the-quest-engine` |
 
 ## Covered by Existing Posts
 
