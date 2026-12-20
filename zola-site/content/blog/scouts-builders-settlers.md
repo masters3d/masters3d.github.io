@@ -1,7 +1,6 @@
 +++
 title = "Scouts, Builders, Settlers"
-date = "2028-03-25"
-draft = true
+date = "2026-12-31"
 description = "Scouts, Builders, and Settlers map onto Search, Drive, and Renew as modes you switch between rather than fixed roles. Because even Settlers build, Builder generalizes into the doing mode, while Settlers act as Critiquers aligned to an ML gate and choose what legacy to leave as Teachers, Judges, or Leaders of the community."
 template = "blog-post.html"
 [taxonomies]
@@ -18,13 +17,17 @@ tags = [
 [extra]
 editorial_track = "quest-engine"
 series = "quest-engine"
+scheduled = true
 related = [
   "quest-engine-introduction",
   "an-engine-inside-each-mode",
   "adding-a-time-horizon",
-  "reward-prediction-error",
   "knowing-walking-returning",
+  "reward-prediction-error",
+  "software-3-0-needs-engineering-not-magic",
+  "safe-self-modification-for-agents",
   "update-propagation",
+  "individual-contributor-levels-as-changing-scope",
 ]
 +++
 
@@ -173,18 +176,14 @@ memory:
   the rest of the system can use it.
 
 Second, look at an evaluation or quality gate in an ML pipeline, alongside the
-critic in actor-critic learning that I covered in
-[Reward Prediction Error](/blog/reward-prediction-error/). Training produces a
-candidate model (the actor or builder). Before that candidate replaces the live
-champion in production, a validation gate critiques it across accuracy, subgroup
-regressions, latency, and safety thresholds. A candidate can beat the champion
-on one headline number and still get rejected because it regresses on a group
-that counts. That rejection also feeds back into the next run so the next
-candidate improves, echoing why I argued for putting autonomous changes behind a
-gate in
-[Software 3.0 Needs Engineering, Not Magic](/blog/software-3-0-needs-engineering-not-magic/)
-and keeping the grade outside the actor in
-[Safe Self-Modification for Agents](/blog/safe-self-modification-for-agents/).
+critic in actor-critic learning. Training produces a candidate model (the actor
+or builder). Before that candidate replaces the live champion in production, a
+validation gate critiques it across accuracy, subgroup regressions, latency, and
+safety thresholds. A candidate can beat the champion on one headline number and
+still get rejected because it regresses on a group that counts. That rejection
+also feeds back into the next run so the next candidate improves, which is why
+autonomous changes belong behind a gate and why the grade stays outside the
+actor.
 
 Settlers as Critiquers run the human version of that ML gate. Both failure
 patterns match too. A gate jammed shut turns into a territorial gatekeeper who
@@ -241,13 +240,12 @@ their legacy is trustworthy standards and decisions that still make sense when
 the Judge is out of the room.
 
 **Leaders of the community** focus on the commons: shared culture, direction,
-trust, and whether the group can renew itself over time (mirroring the widening
-scope in
-[Individual Contributor Levels as Changing Scope](/blog/individual-contributor-levels-as-changing-scope/)).
-When a community leader critiques, they examine the gating rules and norms
-themselves, spotting rules that turned into dead weight, noticing when newcomers
-get shut out, and checking whether people still feel safe saying a broken
-process is broken.
+trust, and whether the group can renew itself over time, matching how senior
+engineering scope widens from individual output to the health of the whole
+organization. When a community leader critiques, they examine the gating rules
+and norms themselves, spotting rules that turned into dead weight, noticing when
+newcomers get shut out, and checking whether people still feel safe saying a
+broken process is broken.
 
 In ML gate terms, they steward the **forget gate and gating policy**, retiring
 obsolete constraints before the system clogs, routing attention to the right
@@ -260,10 +258,9 @@ Most experienced practitioners move across all three over a normal month:
 teaching a newer teammate in the morning, judging a tricky design tradeoff at
 noon, and tending team norms across the quarter. Still, naming which kind of
 Settler you want to grow into changes where you put your time and how you judge
-your own contribution. Every one of the three also feeds
-[Update Propagation](/blog/update-propagation/) in its own way: through people
-(Teachers), through standards (Judges), or through shared culture (Leaders of
-the community).
+your own contribution. Every one of the three also feeds Update Propagation in
+its own way: through people (Teachers), through standards (Judges), or through
+shared culture (Leaders of the community).
 
 Settling never ends the loop for good. Whenever the terrain shifts underneath a
 settled place (a new platform, a new team, or agents changing how engineering
