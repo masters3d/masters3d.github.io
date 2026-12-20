@@ -261,6 +261,38 @@ What principle did the author extract? Why does it matter now? A Field Note may
 replace the extracted principle with an honest open question, but the reader
 should still understand why preserving that question matters.
 
+### Writing From Thin Input: Book Posts and Bare Requests
+
+**DECIDED** (issue #151): Some requests give a title and nothing else ("Blog
+post crisis engineering"). The first attempt (closed PR #152) failed and the
+second was accepted. What went wrong:
+
+| Closed attempt (#152) | Accepted post (`crisis-engineering`) |
+| --- | --- |
+| Invented the author's experience: "I just read", "I liked it", "my favorite idea" | First person only for facts on record (the audiobook list and time left in `the-books-you-read`, his earlier posts) |
+| Summarized the publisher blurb and explained SRE in general | Quoted the book's own definitions, each linked (excerpt, interview, the authors' site) |
+| A review shape ("What I wanted more of") with wishes the author never stated | One thesis that meets his corpus: an incident is not a crisis, set against `if-everything-is-a-sev-2-nothing-is` |
+| Long paragraphs of explanation | One to three sentences per paragraph, short-line turns ("The book is about something else.") |
+| Not in the backlog; dated on a Sunday | Backlog row and a Saturday slot after the posts it links |
+
+Before drafting from thin input:
+
+1. **Build an evidence ledger.** Grep the blog for the topic and the book or
+   person. List what the author has already said, done, or recorded about it,
+   with file and line. Only these items may be written as "I". If the ledger is
+   empty, ask the author for one reaction or story instead of supplying one.
+2. **Source the subject, not a summary of it.** Quote the book or source in its
+   own words (excerpts, author interviews, the author's site) and link each
+   quote. Publisher blurbs are a last resort.
+3. **Find the thesis in the corpus.** Pick the existing post the subject agrees
+   or argues with and write the post as that meeting point. A book post is not
+   a book report: one idea from the book, set against one idea of his.
+4. **Write no opinion he has not stated.** "I liked", "my favorite", "I wanted
+   more" are opinions. Use the book's words and his prior words; let the
+   ending be a question or a next step he can own.
+5. **Then apply `plans/voice.md`**: short paragraphs, plain verbs, a turn with a
+   short line, and no colon reveals.
+
 ### Voice Guidance: Contemporary Techniques
 
 Use these techniques when the subject needs them. They extend the common voice
@@ -941,6 +973,8 @@ already states a thesis in the author's words.
    frontmatter (after `date`) and set the row's Status to `draft`. Zola skips
    drafts in `zola build` and the feed. Date each draft for its planned release:
    new drafts join the end of the queue at one per week (Saturdays from 2027),
+   unless the author asks for an earlier slot; then use the first open Saturday
+   after the latest post it links inline and after any dated fact it relies on,
    and the queue order is the author's review order. The list lives in the
    "Release Schedule" section of `plans/post-backlog.md`. To publish a draft,
    the author reviews it, removes `draft = true`, and the row moves to
