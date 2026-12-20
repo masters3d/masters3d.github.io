@@ -123,7 +123,13 @@ feed_limit = 0
 # URL; skip only that article.
 # www.oreilly.com returns 403 (bot protection) to automated link checkers even
 # though the cited AI Engineering book page loads in a browser; skip only that page.
+# Stanford resets automated requests for the cited Clark and Brennan PDF across
+# repeated CI retries; skip only this PDF.
+# JMIR's valid cited article returns 403 to the automated link checker; skip only
+# this article.
 skip_prefixes = [
+    "https://mental.jmir.org/2021/8/e28150/",
+    "https://web.stanford.edu/~clark/1990s/Clark,%20H.H.%20_%20Brennan,%20S.E.%20_Grounding%20in%20communication_%201991.pdf",
     "https://www.oreilly.com/library/view/ai-engineering/9781098166298/",
     "https://www.inc.com/marcel-schwantes/successful-at-work-but-struggling-everywhere-else-try-this-7-part-life-audit/91413992",
     "https://www.lean.org/lexicon-terms/yokoten/",
@@ -167,8 +173,7 @@ skip_prefixes = [
     "https://oli.org/site/ga/ga-ol-statistics",
 ]
 # skip_anchor_prefixes: add URL prefixes here to skip anchor checking for specific domains
-# Note: zola check always validates external links — this is intentional.
-# CI runs it through scripts/zola_check.py, which rechecks links that got a
-# server error (5xx), rate limit (429) or no response before failing, so a
+# The nightly workflow runs zola check through scripts/zola_check.py, which
+# rechecks links that got a server error (5xx), rate limit (429) or no response, so a
 # one-off outage needs no entry here. Add a prefix to skip_prefixes above only
 # for a host that keeps failing or blocks automated checks.
