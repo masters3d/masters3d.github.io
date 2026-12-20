@@ -127,7 +127,10 @@ feed_limit = 0
 # repeated CI retries; skip only this PDF.
 # JMIR's valid cited article returns 403 to the automated link checker; skip only
 # this article.
+# The cited Argos proverb article failed DNS resolution in consecutive nightly
+# checks on Dec 19 and 20, 2026; skip only this article URL while DNS recovers.
 skip_prefixes = [
+    "https://revistaargos.cucsh.udg.mx/index.php/argos/article/view/212",
     "https://mental.jmir.org/2021/8/e28150/",
     "https://web.stanford.edu/~clark/1990s/Clark,%20H.H.%20_%20Brennan,%20S.E.%20_Grounding%20in%20communication_%201991.pdf",
     "https://www.oreilly.com/library/view/ai-engineering/9781098166298/",
