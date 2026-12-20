@@ -1,13 +1,13 @@
 +++
 title = "Progressive Sequencing: Building the Next Step"
 date = "2028-04-08"
-draft = true
 description = "When the way forward is unclear, a small step can reveal what is blocking the next one. Progressive sequencing is a way to build and revise that path as you go."
 template = "blog-post.html"
 [taxonomies]
 categories = ["Engineering Systems"]
 tags = ["scaffolding", "progressive-disclosure", "forward-progress", "learning", "async-work", "quest-engine"]
 [extra]
+scheduled = true
 editorial_track = "engineering-systems"
 related = ["leverage-and-the-stairs-you-build", "longest-path-learning-data-structures-algorithms-tech-interview", "set-action-reload", "challenge-matching-and-flow", "shared-understanding-as-a-practice"]
 +++

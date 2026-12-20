@@ -1,13 +1,13 @@
 +++
 title = "Perception, Actuation, Calibration"
-date = "2028-02-26"
-draft = true
+date = "2028-04-15"
 description = "Search, Drive, and Renew are human words. Robotics names the same three moves Perception, Actuation, and Calibration. Software names them Scope, Implement, and Refactor, and an agent's file tools name them Read, Write, and Edit. Each move changes something different, and the third checks the system against a standard the system did not make."
 template = "blog-post.html"
 [taxonomies]
 categories = ["Quest Engine"]
 tags = ["quest-engine", "search-drive-renew", "self-similar", "feedback-loops", "measurement", "robotics", "refactoring", "testing", "agents"]
 [extra]
+scheduled = true
 editorial_track = "quest-engine"
 series = "quest-engine"
 related = ["the-fractal-pattern-inside-the-quest-engine", "action-feedback-adjustment", "adaptive-control", "iterative-integration", "objective-function-search-drive-renew"]
