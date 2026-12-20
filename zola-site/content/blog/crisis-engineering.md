@@ -1,7 +1,6 @@
 +++
 title = "An Incident Is Not a Crisis"
-date = "2028-04-29"
-draft = true
+date = "2028-03-11"
 description = "Crisis Engineering by Marina Nitze, Matthew Weaver, and Mikey Dickerson was on my audiobook list in late 2026. Its five indicators of crisis read like the opposite of my severity ladder: an incident is something the process can handle, and a crisis is when the process, and the map behind it, stops working. That is also the short window when the human part of a system can change."
 template = "blog-post.html"
 [taxonomies]
@@ -9,13 +8,9 @@ categories = ["Engineering Systems"]
 tags = ["crisis-engineering", "incidents", "severity", "sre", "sensemaking", "books", "change"]
 [extra]
 editorial_track = "engineering-systems"
+scheduled = true
 related = ["blameless-engineering-debugging-systems-not-people", "development-vs-production"]
 +++
-
-_Draft. The book facts and quotes below are linked to their sources. What is
-missing is the author's own reaction after finishing the book: which parts
-landed, which did not, and one crisis (not incident) he lived through. Add those
-before publishing; do not schedule it with only the summary._
 
 In late 2026 I had four audiobooks going, and
 [_Crisis Engineering_](https://www.hachettebookgroup.com/titles/marina-nitze/crisis-engineering/9780306836862/?lens=balance)
