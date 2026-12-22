@@ -2,7 +2,7 @@
 title = "Thinking in Systems Meets the Quest Engine"
 date = "2028-04-29"
 draft = true
-description = "Donella Meadows's stocks, flows, and feedback loops describe how a system changes over time. The Quest Engine's horizons describe how people search, act, and renew at different scales. The models overlap, but they are not the same."
+description = "Stocks, flows, and feedback loops exist within nested systems. At a short time horizon, the Quest Engine takes a meta view: Search identifies stocks, Drive directs flows, and Renew improves the feedback loops that guide the work."
 template = "blog-post.html"
 [taxonomies]
 categories = ["Engineering Systems"]
@@ -41,53 +41,94 @@ as quickly as the decision that changes its flows. Meadows's
 [publisher page](https://www.chelseagreen.com/product/thinking-in-systems/)
 lists stocks, flows, feedback, and time delays among the book's core concepts.
 
-The Quest Engine describes another part of the picture. I use
-[short, mid, and long horizons](/blog/adding-a-time-horizon/) for operational,
-tactical, and strategic work. Search gathers context, Drive acts on it, and
-Renew improves the next loop. Those are modes of work, not the quantities that
-accumulate inside a system.
+## Systems inside systems
 
-| Systems thinking                                                     | Quest Engine                                                                      | Where the comparison stops                                                                                        |
-| -------------------------------------------------------------------- | --------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------- |
-| A stock is a level that accumulates over time.                       | A horizon sets the scale of a Search–Drive–Renew loop.                            | A horizon is not a stock, and a stock is not a phase.                                                             |
-| A flow changes a stock.                                              | Drive changes something in the world.                                             | Drive can change a flow, but the two are not interchangeable.                                                     |
-| Feedback uses information about a system's state to alter its flows. | Search notices conditions; Drive acts; Renew carries learning into the next loop. | Feedback may operate continuously inside a loop. Renew is not just the corrective part of every feedback process. |
+A stock, a flow, and a feedback loop are not three separate pieces of the Quest
+Engine. Each part of the engine is itself made of systems. Those systems contain
+other systems, from the molecular scale to the systems we see at the scale of a
+team, and beyond.
 
-This distinction keeps the comparison useful. Calling every repeated process the
-Quest Engine would hide the mechanics Meadows helps make visible. Calling every
-stock change a Drive would miss the inflows and outflows that keep changing
-between deliberate actions.
+Zoom in on a flow and there is a system doing the moving. It has its own stocks,
+flows, and feedback. Zoom in on the feedback loop and the sensor, the signal,
+and the action all have systems behind them too.
 
-## The horizons change the question
+Think of stocks, flows, and loops as dimensions of a system. First there is what
+has accumulated. Then there is what moves in and out. Then there are the paths
+that bring information about the result back to change the movement. This is a
+way to look at the system, not a claim that the pieces exist separately. The
+stock contains systems; the flow has stocks of its own; the loop has flows of
+information and action.
 
-At the short, operational horizon, a test result can feed back into a code
-change. The team searches for the failure, acts, and adjusts based on the
-result. In stock-and-flow terms, that action may change a flow, while the
-system's state changes only as the flow continues.
+The Quest Engine is meta. It gives people a way to understand and work on those
+systems, while being made of systems itself. Its modes each contain smaller
+loops, as I described in
+[An Engine Inside Each Mode](/blog/an-engine-inside-each-mode/).
 
-At the mid, tactical horizon, the question can shift to what is accumulating:
-unresolved work, repeated defects, or the team's capacity to deliver. A
-project's audit can inform the next search, but the audit does not itself tell
-us which flows created the current stock.
+## Search the stocks, drive the flows, renew the loops
 
-At the long, strategic horizon, a team can look at accumulated reliability,
-capacity, or recurring failure across quarters. A new direction may change
-flows, but the stock may take longer to respond. That delay makes a quick
-before-and-after judgment unreliable.
+The [time horizon](/blog/adding-a-time-horizon/) matters for this mapping. Start
+with a very short operational horizon, perhaps minutes for a service, though
+what counts as short depends on the system. Choose a boundary and a goal: what
+system are we trying to understand, and what state are we trying to reach?
 
-These are not competing descriptions. The
-[Quest Engine's time horizons](/blog/adding-a-time-horizon/) orient the work
-loop; stock-and-flow thinking helps explain how the system being worked on
-behaves. Each horizon can contain feedback and stocks. A stock can persist
-across several horizons, while its flows change many times inside one.
+**Search asks what we have.** Identify the stocks inside that boundary and their
+current state. What has accumulated? What can run out? Looking for a stock also
+means learning enough about the flows and feedback around it to understand what
+the number means.
 
-The connection also shows why the loops do not collapse into one another. A test
-can steer an operational action without improving the system that will run the
-next project. An audit can carry learning forward without changing the capacity
-stock immediately. And a strategic renewal can choose a new direction without
-guaranteeing the flows needed to make it happen.
+**Drive directs the flows.** With a goal in view, decide what should flow in or
+out and act on the flows available to us. The things moving the flow are systems
+too, with their own stocks and constraints. A change to a valve, a queue, or a
+team does not make the surrounding system disappear.
 
-_Meadows gives a way to ask what accumulates and what moves it. The Quest Engine
-gives a way to ask how people learn, act, and improve across time horizons.
-Keeping both questions in view makes the relationship clearer than trying to map
-one model directly onto the other._
+**Renew improves the feedback loops.** Look at how information about the result
+comes back and how it changes the next action. Is the signal timely? Does it
+show the state we care about? Does it reach someone or something able to act?
+Renew can create or improve that path, and use what it teaches to improve the
+whole system doing the work.
+
+The mapping is about the focus of each mode, not a rule that stocks exist only
+in Search, flows only in Drive, or feedback only in Renew. Feedback can steer an
+action during Drive. Renew goes a level up and asks how the feedback and the
+working system can serve the next loop better.
+
+## A queue in minutes
+
+Imagine a service with a queue of requests and a goal of keeping requests from
+waiting too long. Search identifies the current stock of waiting requests, how
+long they have waited, and the rates at which requests arrive and are handled.
+
+Drive might add available workers or slow incoming requests. The queue is the
+stock; arrivals and completed requests are flows. The workers are another
+system: their available capacity can accumulate or be consumed, and the work
+they perform has its own inputs and constraints.
+
+While the service runs, the team watches queue age and adjusts the workers. That
+is feedback helping steer the current action. Renew asks about that loop itself:
+does the queue-age signal arrive soon enough, and does it reach the people who
+can change capacity? If it arrives late, the team can improve the alert or the
+response path, then check whether the next round of work becomes easier to
+steer.
+
+The stock can keep growing after an intervention if arrivals still exceed
+completions. A delayed signal can also invite repeated changes before the first
+one has had time to work. Knowing the goal is not enough; the flows and the
+timing have to support it.
+
+## Zoom out
+
+The same questions travel to longer horizons. Over a project, Search can
+identify accumulated work and knowledge, Drive can direct the work flowing
+through the team, and Renew can improve the review and learning loops. Across
+quarters, the stocks and goals may be different, and renewal may change how
+projects are chosen or how capacity is built.
+
+Each horizon still contains stocks, flows, and feedback in every mode. A short
+loop does not automatically improve the longer one: someone has to carry what
+was learned into the next decision. The horizons help choose the frame; they do
+not put a clock on when feedback or improvement is allowed to happen.
+
+_Meadows helps me see what accumulates, what moves, and what feeds back. The
+Quest Engine takes a meta view of that system: search the stocks, drive the
+flows, and renew the loops so people can understand and solve problems at the
+scale in front of them._
