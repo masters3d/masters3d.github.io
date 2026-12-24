@@ -1,18 +1,16 @@
 +++
 title = "Thinking in Systems: Donella Meadows on Delays and Feedback"
 date = "2028-04-29"
-draft = true
 description = "Donella Meadows's Thinking in Systems traces how stocks, flows, feedback, and delays create patterns that surprise us. The book moves from system basics through traps and leverage points to how we can live with complex systems."
 template = "blog-post.html"
 [taxonomies]
 categories = ["Engineering Systems"]
 tags = ["systems-thinking", "stocks-and-flows", "feedback-loops", "books"]
 [extra]
+scheduled = true
 editorial_track = "engineering-systems"
 related = ["adding-a-time-horizon"]
 +++
-
-_Draft book review. It needs the author's review before it can be published._
 
 Donella Meadows's
 [_Thinking in Systems_](https://www.chelseagreen.com/product/thinking-in-systems/)
@@ -186,4 +184,6 @@ questions: Search identifies the stocks and the system around them, Drive acts
 on flows toward a goal, and Renew improves the feedback and the system doing the
 work. That is a correlation, not a one-to-one mapping. Every mode contains
 stocks, flows, delays, and feedback; the [horizon](/blog/adding-a-time-horizon/)
-helps choose the scale for the inquiry.
+helps choose the scale for the inquiry. Renew adds the meta-level question: is
+the whole process getting more effective from what it learns, rather than only
+asking whether one component is closer to its target?
