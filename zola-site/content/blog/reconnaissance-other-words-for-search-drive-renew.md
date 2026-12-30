@@ -1,13 +1,13 @@
 +++
 title = "Reconnaissance, and Other Words for Search, Drive, and Renew"
-date = "2028-04-29"
-draft = true
+date = "2028-05-13"
 description = "Reflect, Reminisce, and Renew all start with re-. Looking for words like them turns up Reconnaissance for Search, Realize and Resolve for Drive, and a longer list for Renew. Testing each word shows what its move has to do, and why looking ahead and looking back share a root."
 template = "blog-post.html"
 [taxonomies]
 categories = ["Quest Engine"]
 tags = ["quest-engine", "search-drive-renew", "language", "reconnaissance", "reflection", "memory", "contextual-awareness"]
 [extra]
+scheduled = true
 editorial_track = "quest-engine"
 series = "quest-engine"
 related = ["perception-actuation-calibration", "scouts-builders-settlers", "context-hunting-vs-context-gathering", "an-engine-inside-each-mode", "sprintspective-one-loop"]
