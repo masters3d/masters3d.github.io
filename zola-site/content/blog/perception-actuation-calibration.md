@@ -242,12 +242,18 @@ And nobody has to persuade a robot arm to get calibrated. People need reasons to
 look, to act, and to look back, so the human names come paired with Mastery,
 Autonomy, and Purpose.
 
+The names are not a vocabulary everyone has to adopt. I use Search, Drive, and
+Renew because those words carry the meaning I need. Someone else might choose
+Recon, Realize, and Reload. The words are yours to choose; what matters is that
+each one names a move you recognize, and together they help you use the loop.
+Otherwise, it is only a list of words.
+
 _My notes give robotics words to two of the three pillars, and I would add
 Calibration as the third. The loop has had film names here before.
 [Set. Action. Reload.](/blog/set-action-reload/) came from a film set, and
 [Knowing, Walking, Returning](/blog/knowing-walking-returning/) started with a
 line from Morpheus. I think the four lists in this post name one loop, and the
 machine names show that it holds with no person in it. I will keep Search,
-Drive, and Renew for people, because people need the reasons those names carry.
-When you renew, what do you check yourself against, and could you change it if
-you wanted to?_
+Drive, and Renew for myself, because they carry the reasons those names need for
+me. You can pick words that do the same for you. When you renew, what do you
+check yourself against, and could you change it if you wanted to?_
