@@ -123,6 +123,7 @@ which the template shows once both posts are published
 | 77 | 2028-04-22 | U22 | Software Factories Need a Why | `software-factories-need-a-why` |
 | 83 | 2028-05-06 | U25 | The Siren Call of Scripting | `the-siren-call-of-scripting` |
 | 84 | 2028-05-13 | U26 | Reconnaissance, and Other Words for Search, Drive, and Renew | `reconnaissance-other-words-for-search-drive-renew` |
+| 85 | 2028-05-20 | U27 | Do Not Be Afraid to Measure | `do-not-be-afraid-to-measure` |
 
 ## Engineering Systems
 
@@ -255,6 +256,7 @@ date is a placeholder far enough out to keep the draft gate quiet.
 | U23 | _Crisis Engineering_ (Nitze, Weaver, Dickerson) read against the severity ladder: Layer Aleph's five indicators of crisis (fundamental surprise, failed sensemaking, core function stops, visibility, rigid deadline), a crisis as the window when the human part of a system can change, a broken map versus an incident runbook, and using the window instead of only restoring service. Replaces closed PR #152. Author approved; scheduled for 2028-03-11 (#81), the first open Saturday after the posts it links inline (`the-books-you-read` 2028-02-05, `shared-reality-and-the-reality-distortion-field` 2028-03-04) | Author's request, issue #151 | Engineering Systems | scheduled | `crisis-engineering` |
 | U25 | The appeal and long-term cost of scripting a proof of concept, why agents change the starting choice, small bootstrap shims, deployment constraints, and choosing control between assembly and garbage-collected languages. Draft at the end of the queue (#83), after the slot claimed by open PRs | Author's request, issue #170 | Software Engineering | draft | `the-siren-call-of-scripting` |
 | U26 | Reconnaissance as another word for Search, tested against Reconnoiter, Research, Scout, Hunt, and Explore; words for Drive (Resolve, Realize, Respond, Release, Render, Reach, Run); and the author's three words for Renew (Reflect, Reminisce, Renew) read as steps: recall what happened, compare it with what was expected, change something, with twelve more re- words sorted under those steps. Latin _recognoscere_ means both to recollect and to investigate, and Aristotle calls recollection "a sort of investigation," so looking ahead and looking back share a root. Search, Drive, and Renew stay the names. Scheduled for 2028-05-13 (#84) | Author's request, December 2026 | Quest Engine | scheduled | `reconnaissance-other-words-for-search-drive-renew` |
+| U27 | Fear of looking at weight, age, finances, or learning gaps can leave Drive working from an outdated picture. Search seeks useful evidence without requiring public disclosure, Drive chooses an action within our control, and Renew improves the measurement and feedback process. Grounded in the author's weight-loss comparison, with hypothetical human examples and limits on health tracking. Draft at the end of the Release Schedule (#85, 2028-05-20), avoiding IDs and dates claimed by open PRs | Author's request, issue #172 | Human Systems | draft | `do-not-be-afraid-to-measure` |
 
 ## Covered by Existing Posts
 
